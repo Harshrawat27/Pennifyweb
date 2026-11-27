@@ -1,0 +1,40 @@
+import type { MetadataRoute } from 'next';
+import { SITE_URL, LEGAL_LOCALES } from '@/lib/site';
+import { BLOG_LANG_META, BLOG_LANGS, getAllPosts, getPosts } from '@/lib/blog';
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+  const url = (path: string) => `${SITE_URL}${path}`;
+
+  const staticPages: MetadataRoute.Sitemap = [
+    { url: url('/'), lastModified: now, changeFrequency: 'weekly', priority: 1 },
+    { url: url('/support'), changeFrequency: 'monthly', priority: 0.5 },
+    { url: url('/privacy'), changeFrequency: 'yearly', priority: 0.3 },
+    { url: url('/terms'), changeFrequency: 'yearly', priority: 0.3 },
+    ...LEGAL_LOCALES.flatMap((l) => [
+      { url: url(`/${l}/support`), changeFrequency: 'monthly' as const, priority: 0.4 },
+      { url: url(`/${l}/privacy`), changeFrequency: 'yearly' as const, priority: 0.2 },
+    ]),
+  ];
+
+  // Only list a blog index once it has at least one published post.
+  const blogIndexes: MetadataRoute.Sitemap = BLOG_LANGS.filter(
+    (l) => getPosts(l).some((p) => !p.draft)
+  ).map((l) => ({
+    url: url(BLOG_LANG_META[l].basePath),
+    lastModified: now,
+    changeFrequency: 'daily',
+    priority: 0.8,
+  }));
+
+  const posts: MetadataRoute.Sitemap = getAllPosts()
+    .filter((p) => !p.draft)
+    .map((p) => ({
+      url: url(p.url),
+      lastModified: new Date(`${p.updated || p.date}T00:00:00Z`),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    }));
+
+  return [...staticPages, ...blogIndexes, ...posts];
+}
