@@ -1,5 +1,8 @@
 'use client';
 import React, { useState } from 'react';
+import Link from 'next/link';
+import { HOME_EN, HOME_LANG_LABELS, type HomeDict, type HomeLang } from '@/lib/home-i18n';
+import { APP_STORE_URL } from '@/lib/site';
 
 const BADGE_HEIGHT = 52;
 
@@ -12,10 +15,10 @@ const hoverOff = (e: React.MouseEvent) => {
   (e.currentTarget as HTMLElement).style.transform = 'translateY(0)';
 };
 
-function AppStoreBadge() {
+function AppStoreBadge({ alt }: { alt: string }) {
   return (
     <a
-      href='https://apps.apple.com/us/app/spendler/id6760784989'
+      href={APP_STORE_URL}
       target='_blank'
       rel='noopener noreferrer'
       style={{
@@ -30,7 +33,7 @@ function AppStoreBadge() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src='/applestore.svg'
-        alt='Download on the App Store'
+        alt={alt}
         style={{ height: BADGE_HEIGHT, width: 'auto', display: 'block' }}
       />
     </a>
@@ -64,64 +67,17 @@ function AppImg({
 }
 
 // ─── Features Tabs ────────────────────────────────────────────────────────────
-const FEATURES = [
-  {
-    id: 'dashboard',
-    icon: '🏠',
-    label: 'Dashboard',
-    title: 'Everything at a glance',
-    desc: "Open the app and instantly see your total balance, how much you've spent this month vs your budget, and your most recent transactions — all on one screen.",
-    screenshot: '/home-page.webp',
-    alt: 'Spendler home dashboard showing balance and transactions',
-  },
-  {
-    id: 'reports',
-    icon: '📊',
-    label: 'Reports',
-    title: 'See where your money really goes',
-    desc: 'A beautiful donut chart breaks down your spending by category every month. Hover any slice to drill into the numbers. Navigate month by month to spot trends.',
-    screenshot: '/report.webp',
-    alt: 'Spendler monthly spending report with donut chart',
-  },
-  {
-    id: 'budgets',
-    icon: '🎯',
-    label: 'Budget & Goals',
-    title: 'Plan spending. Save for goals.',
-    desc: "Set per-category budgets so you always know when you're close to your limit. Add savings goals for big purchases and track your progress every month.",
-    screenshot: '/plan-budgets-for-category-and-for-goals.webp',
-    alt: 'Spendler budget tracking and savings goals',
-  },
-  {
-    id: 'categories',
-    icon: '🏷️',
-    label: '40+ Categories',
-    title: '40+ categories built in',
-    desc: 'Food & Drink, Transport, Shopping, Health, Entertainment and more — organized into groups that match how you actually spend. Fully customizable too.',
-    screenshot: '/40-categories-for-you.webp',
-    alt: 'Spendler 40+ spending categories',
-  },
-  {
-    id: 'subscriptions',
-    icon: '🔄',
-    label: 'Subscriptions',
-    title: 'Know your monthly commitments',
-    desc: 'Every recurring payment in one place. See the total monthly cost of all your subscriptions, when each renews next, and which category it belongs to.',
-    screenshot: '/track-subscriptions.webp',
-    alt: 'Spendler subscription tracker showing Netflix, Gym, Claude',
-  },
-  {
-    id: 'rules',
-    icon: '⚡',
-    label: 'Smart Rules',
-    title: 'Automate what you repeat',
-    desc: 'Create keyword rules once — "healthy food" → Gym & Fitness, "outside food" → Restaurants. Every matching transaction is instantly categorized, no AI needed.',
-    screenshot: '/smart-rules.webp',
-    alt: 'Spendler smart rules for auto-categorization',
-  },
+const FEATURE_VISUALS = [
+  { id: 'dashboard', icon: '🏠', screenshot: '/home-page.webp' },
+  { id: 'reports', icon: '📊', screenshot: '/report.webp' },
+  { id: 'budgets', icon: '🎯', screenshot: '/plan-budgets-for-category-and-for-goals.webp' },
+  { id: 'categories', icon: '🏷️', screenshot: '/40-categories-for-you.webp' },
+  { id: 'subscriptions', icon: '🔄', screenshot: '/track-subscriptions.webp' },
+  { id: 'rules', icon: '⚡', screenshot: '/smart-rules.webp' },
 ];
 
-function FeaturesTabs() {
+function FeaturesTabs({ t }: { t: HomeDict }) {
+  const FEATURES = FEATURE_VISUALS.map((v, i) => ({ ...v, ...t.features.items[i] }));
   const [active, setActive] = useState(0);
   const [animKey, setAnimKey] = useState(0);
 
@@ -214,12 +170,12 @@ function FeaturesTabs() {
 }
 
 // ─── Navbar ───────────────────────────────────────────────────────────────────
-function Navbar() {
+function Navbar({ t }: { t: HomeDict }) {
   const [open, setOpen] = useState(false);
   const NAV_LINKS = [
-    { label: 'Features', href: '#features' },
-    { label: 'Reports', href: '#reports' },
-    { label: 'Blog', href: '/blog' },
+    { label: t.nav.features, href: '#features' },
+    { label: t.nav.reports, href: '#reports' },
+    { label: t.nav.blog, href: t.links.blog },
   ];
   return (
     <div
@@ -245,8 +201,8 @@ function Navbar() {
             justifyContent: 'space-between',
           }}
         >
-          <a
-            href='/'
+          <Link
+            href={t.htmlLang === 'en' ? '/' : `/${t.htmlLang}`}
             style={{
               display: 'flex',
               alignItems: 'center',
@@ -275,7 +231,7 @@ function Navbar() {
             >
               Spendler
             </span>
-          </a>
+          </Link>
 
           {/* Desktop links */}
           <div className='nav-desktop-links'>
@@ -289,7 +245,7 @@ function Navbar() {
           {/* Desktop CTA */}
           <a
             className='nav-desktop-cta'
-            href='https://apps.apple.com/us/app/spendler/id6760784989'
+            href={APP_STORE_URL}
             target='_blank'
             rel='noopener noreferrer'
             style={{
@@ -309,7 +265,7 @@ function Navbar() {
               ((e.currentTarget as HTMLElement).style.opacity = '1')
             }
           >
-            Get the App
+            {t.nav.getApp}
           </a>
 
           {/* Hamburger */}
@@ -387,11 +343,11 @@ function Navbar() {
           ))}
           <a
             className='nav-mobile-cta'
-            href='https://apps.apple.com/us/app/spendler/id6760784989'
+            href={APP_STORE_URL}
             target='_blank'
             rel='noopener noreferrer'
           >
-            Get the App
+            {t.nav.getApp}
           </a>
         </div>
       </nav>
@@ -400,9 +356,15 @@ function Navbar() {
 }
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
-export default function HomePage() {
+export default function HomePage({
+  t = HOME_EN,
+  lang = 'en',
+}: {
+  t?: HomeDict;
+  lang?: HomeLang;
+}) {
   return (
-    <div style={{ background: '#fff', color: '#111', minHeight: '100vh' }}>
+    <div lang={t.htmlLang} style={{ background: '#fff', color: '#111', minHeight: '100vh' }}>
       <style>{`
         * { font-family: var(--font-bricolage), system-ui, sans-serif !important; box-sizing: border-box; }
 
@@ -481,7 +443,7 @@ export default function HomePage() {
         }
       `}</style>
 
-      <Navbar />
+      <Navbar t={t} />
 
       {/* ══ Hero ═══════════════════════════════════════════════════════════════ */}
       <section
@@ -538,7 +500,7 @@ export default function HomePage() {
                 marginBottom: 22,
               }}
             >
-              <span>✦</span> AI-Powered Personal Finance
+              <span>✦</span> {t.hero.pill}
             </div>
             <h1
               className='a-up-1'
@@ -551,9 +513,9 @@ export default function HomePage() {
                 margin: '0 0 20px',
               }}
             >
-              Track every penny.
+              {t.hero.titleA}
               <br />
-              <span style={{ color: '#888' }}>AI handles the rest.</span>
+              <span style={{ color: '#888' }}>{t.hero.titleB}</span>
             </h1>
             <p
               className='a-up-2'
@@ -566,8 +528,7 @@ export default function HomePage() {
                 fontWeight: 400,
               }}
             >
-              Add a transaction, Spendler categorizes it instantly. Set budgets,
-              track goals, monitor subscriptions — all in one clean app.
+              {t.hero.sub}
             </p>
             <div
               className='a-up-3'
@@ -578,7 +539,7 @@ export default function HomePage() {
                 alignItems: 'center',
               }}
             >
-              <AppStoreBadge />
+              <AppStoreBadge alt={t.badgeAlt} />
             </div>
             <div
               className='a-up-3'
@@ -589,7 +550,7 @@ export default function HomePage() {
                 flexWrap: 'wrap',
               }}
             >
-              {['Free to download', 'Works offline', '40+ categories'].map(
+              {t.hero.checks.map(
                 (label) => (
                   <div
                     key={label}
@@ -629,7 +590,7 @@ export default function HomePage() {
             <div className='phone-hero'>
               <AppImg
                 src='/home-page.webp'
-                alt='Spendler home dashboard'
+                alt={t.features.items[0].alt}
                 width={320}
               />
             </div>
@@ -661,24 +622,24 @@ export default function HomePage() {
                   marginBottom: 8,
                 }}
               >
-                AI Categorized
+                {t.card.aiCategorized}
               </div>
               {[
                 {
-                  name: 'Rice',
-                  tag: 'Groceries',
+                  name: t.card.tx[0].name,
+                  tag: t.card.tx[0].tag,
                   color: '#F97316',
                   bg: '#FFF7ED',
                 },
                 {
-                  name: 'Netflix',
-                  tag: 'Streaming',
+                  name: t.card.tx[1].name,
+                  tag: t.card.tx[1].tag,
                   color: '#EC4899',
                   bg: '#FDF2F8',
                 },
                 {
-                  name: 'Petrol',
-                  tag: 'Fuel',
+                  name: t.card.tx[2].name,
+                  tag: t.card.tx[2].tag,
                   color: '#3B82F6',
                   bg: '#EFF6FF',
                 },
@@ -737,7 +698,7 @@ export default function HomePage() {
                   marginBottom: 4,
                 }}
               >
-                This month
+                {t.card.thisMonth}
               </div>
               <div
                 style={{
@@ -747,7 +708,7 @@ export default function HomePage() {
                   letterSpacing: '-0.5px',
                 }}
               >
-                $1,289
+                {t.card.amount}
               </div>
               <div
                 style={{
@@ -757,7 +718,7 @@ export default function HomePage() {
                   marginTop: 2,
                 }}
               >
-                27% of budget
+                {t.card.ofBudget}
               </div>
             </div>
           </div>
@@ -783,12 +744,7 @@ export default function HomePage() {
             flexWrap: 'wrap',
           }}
         >
-          {[
-            ['40+', 'Smart categories'],
-            ['$0', 'Monthly cost'],
-            ['100%', 'Offline capable'],
-            ['< 1s', 'AI categorization'],
-          ].map(([n, l]) => (
+          {t.stats.map(([n, l]) => (
             <div key={l} style={{ textAlign: 'center' }}>
               <div
                 style={{
@@ -836,7 +792,7 @@ export default function HomePage() {
                 marginBottom: 16,
               }}
             >
-              ✦ Everything you need
+              {t.features.eyebrow}
             </div>
             <h2
               style={{
@@ -848,7 +804,7 @@ export default function HomePage() {
                 margin: '0 0 14px',
               }}
             >
-              One app, your entire financial life
+              {t.features.title}
             </h2>
             <p
               style={{
@@ -859,11 +815,10 @@ export default function HomePage() {
                 lineHeight: 1.65,
               }}
             >
-              From daily transactions to long-term goals — explore every feature
-              Spendler has to offer.
+              {t.features.sub}
             </p>
           </div>
-          <FeaturesTabs />
+          <FeaturesTabs t={t} />
         </div>
       </section>
 
@@ -886,7 +841,7 @@ export default function HomePage() {
           <div className='a-in' style={{ flexShrink: 0 }}>
             <AppImg
               src='/monthly-transactions.webp'
-              alt='Monthly transactions view'
+              alt={t.monthly.imageAlt}
               width={320}
             />
           </div>
@@ -905,7 +860,7 @@ export default function HomePage() {
                 marginBottom: 20,
               }}
             >
-              📅 Monthly View
+              {t.monthly.eyebrow}
             </div>
             <h2
               style={{
@@ -917,7 +872,7 @@ export default function HomePage() {
                 margin: '0 0 18px',
               }}
             >
-              Every transaction, perfectly organized
+              {t.monthly.title}
             </h2>
             <p
               style={{
@@ -927,27 +882,13 @@ export default function HomePage() {
                 margin: '0 0 28px',
               }}
             >
-              Browse your full transaction history by month. Search anything,
-              filter by category, and see your top spending categories at a
-              glance.
+              {t.monthly.text}
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
               {[
-                {
-                  icon: '🔍',
-                  title: 'Instant search',
-                  desc: 'Find any transaction by name in milliseconds',
-                },
-                {
-                  icon: '📈',
-                  title: 'Top categories',
-                  desc: 'See which categories consumed most of your budget',
-                },
-                {
-                  icon: '💳',
-                  title: 'Income & expenses',
-                  desc: 'Track both sides to see your true net cashflow',
-                },
+                { icon: '🔍', ...t.monthly.items[0] },
+                { icon: '📈', ...t.monthly.items[1] },
+                { icon: '💳', ...t.monthly.items[2] },
               ].map((item) => (
                 <div
                   key={item.title}
@@ -1013,7 +954,7 @@ export default function HomePage() {
               marginBottom: 16,
             }}
           >
-            Get started in minutes
+            {t.cta.eyebrow}
           </div>
           <h2
             style={{
@@ -1025,7 +966,7 @@ export default function HomePage() {
               margin: '0 0 20px',
             }}
           >
-            Take control of your money
+            {t.cta.title}
           </h2>
           <p
             style={{
@@ -1035,8 +976,7 @@ export default function HomePage() {
               lineHeight: 1.65,
             }}
           >
-            Track expenses, set budgets, and hit your financial goals. Free to
-            download, works offline, and genuinely easy to use.
+            {t.cta.text}
           </p>
           <div
             style={{
@@ -1046,10 +986,10 @@ export default function HomePage() {
               flexWrap: 'wrap',
             }}
           >
-            <AppStoreBadge />
+            <AppStoreBadge alt={t.badgeAlt} />
           </div>
           <p style={{ fontSize: 13, color: '#333', marginTop: 24 }}>
-            Free download · Works offline · No bank linking needed
+            {t.cta.note}
           </p>
         </div>
       </section>
@@ -1105,25 +1045,39 @@ export default function HomePage() {
               </span>
             </div>
             <div style={{ fontSize: 13, color: '#444' }}>
-              Personal finance, crystal clear.
+              {t.footer.tagline}
             </div>
           </div>
           <div style={{ display: 'flex', gap: 28 }}>
-            <a className='footer-link' href='/privacy'>
-              Privacy
+            <a className='footer-link' href={t.links.privacy}>
+              {t.footer.privacy}
             </a>
-            <a className='footer-link' href='/terms'>
-              Terms
+            <a className='footer-link' href={t.links.terms}>
+              {t.footer.terms}
             </a>
-            <a className='footer-link' href='/blog'>
-              Blog
+            <a className='footer-link' href={t.links.blog}>
+              {t.footer.blog}
             </a>
-            <a className='footer-link' href='/support'>
-              Contact
+            <a className='footer-link' href={t.links.support}>
+              {t.footer.contact}
             </a>
           </div>
           <div style={{ fontSize: 13, color: '#333' }}>
-            © 2026 Spendler. All rights reserved.
+            © 2026 Spendler. {t.footer.rights}
+          </div>
+          <div style={{ display: 'flex', gap: 16, fontSize: 13 }}>
+            {(Object.keys(HOME_LANG_LABELS) as HomeLang[]).map((l) => (
+              <a
+                key={l}
+                className='footer-link'
+                href={HOME_LANG_LABELS[l].href}
+                hrefLang={l}
+                aria-current={l === lang ? 'page' : undefined}
+                style={l === lang ? { color: '#fff' } : undefined}
+              >
+                {HOME_LANG_LABELS[l].label}
+              </a>
+            ))}
           </div>
         </div>
       </footer>

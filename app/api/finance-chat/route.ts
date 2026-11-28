@@ -4,7 +4,7 @@ import { NextRequest } from 'next/server';
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
 export async function POST(req: NextRequest) {
-  const { question, transactions, preferences } = await req.json();
+  const { question, transactions, preferences, language } = await req.json();
 
   if (!question || !transactions) {
     return new Response(JSON.stringify({ error: 'Missing required fields' }), {
@@ -22,6 +22,15 @@ export async function POST(req: NextRequest) {
           ? '€'
           : currency;
   const monthlyBudget = preferences?.monthlyBudget ?? null;
+
+  // App language (sent by app versions with localization). Older apps send nothing → English.
+  const LANGUAGE_NAMES: Record<string, string> = {
+    en: 'English',
+    de: 'German (informal "du")',
+    ja: 'Japanese (polite です・ます)',
+    fr: 'French (formal "vous")',
+  };
+  const replyLanguage = LANGUAGE_NAMES[language] ?? 'English';
 
   const txSummary = transactions.map((tx: any) => ({
     date: tx.date,
@@ -47,7 +56,9 @@ Rules:
 - For data comparisons or breakdowns, use a clean markdown table
 - If the user asks for something you cannot compute from this data, say so clearly
 - Do not make up or estimate data — only use what is provided
-- Keep responses friendly and conversational`;
+- Keep responses friendly and conversational
+- Always reply in ${replyLanguage}, even if the category names or transaction titles are in another language. Translate category names in your answer when it reads more naturally.
+- Format amounts and dates the way a native ${replyLanguage.split(' ')[0]} speaker expects`;
 
   const stream = await openai.chat.completions.create({
     model: 'gpt-4o',

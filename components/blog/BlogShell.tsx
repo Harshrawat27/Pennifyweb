@@ -10,11 +10,12 @@ export default function BlogShell({
   children: React.ReactNode;
 }) {
   const meta = BLOG_LANG_META[lang];
+  const prefix = lang === 'en' ? '' : `/${lang}`;
   return (
     <div className='blog-root' lang={meta.htmlLang}>
       <header className='blog-header'>
         <div className='blog-container blog-header-inner'>
-          <Link href='/' className='blog-brand'>
+          <Link href={prefix || '/'} className='blog-brand'>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src='/logo.png' alt='' width={28} height={28} />
             <span>Spendler</span>
@@ -51,9 +52,9 @@ export default function BlogShell({
             ))}
           </nav>
           <nav className='blog-footer-links'>
-            <Link href='/privacy'>Privacy</Link>
-            <Link href='/terms'>Terms</Link>
-            <Link href='/support'>Support</Link>
+            <Link href={`${prefix}/privacy`}>{meta.ui.privacy}</Link>
+            <Link href='/terms'>{meta.ui.terms}</Link>
+            <Link href={`${prefix}/support`}>{meta.ui.support}</Link>
           </nav>
         </div>
       </footer>

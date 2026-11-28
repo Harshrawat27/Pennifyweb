@@ -69,6 +69,7 @@ export default function BlogPostView({ post }: { post: Post }) {
               {post.readingMinutes} {meta.ui.minRead}
             </span>
             {post.draft && <span className='blog-draft'>DRAFT</span>}
+                    {!post.draft && post.scheduled && <span className='blog-draft'>SCHEDULED</span>}
           </div>
         </header>
 

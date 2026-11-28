@@ -13,7 +13,10 @@ import {
 export const metadata: Metadata = {
   title: { absolute: DEFAULT_TITLE },
   description: DEFAULT_DESCRIPTION,
-  alternates: { canonical: '/' },
+  alternates: {
+    canonical: '/',
+    languages: { 'x-default': '/', en: '/', de: '/de', ja: '/ja', fr: '/fr' },
+  },
   openGraph: {
     type: 'website',
     url: '/',

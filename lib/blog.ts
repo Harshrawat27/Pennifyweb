@@ -16,6 +16,14 @@ import { marked } from 'marked';
  *   cover:          Header image path, e.g. /blog/budget-categories.jpg
  *   coverAlt:       Alt text for the header image
  *   draft:          true = only visible in `npm run dev`          optional
+ *
+ * Scheduling: a post whose `date` is in the future stays hidden on the live
+ * site until that day (UTC). It goes live on the next deploy on/after that
+ * date; the daily cron in vercel.json triggers that deploy automatically.
+ * In `npm run dev` every post is visible, with a DRAFT / SCHEDULED badge.
+ *
+ * Covers: `cover` is only used once the image file exists in /public, so you
+ * can set it before the image is made. Any of .webp/.png/.jpg works.
  */
 
 export const BLOG_LANGS = ['en', 'de', 'ja', 'fr'] as const;
@@ -40,6 +48,9 @@ type LangMeta = {
     ctaTitle: string;
     ctaText: string;
     ctaButton: string;
+    privacy: string;
+    terms: string;
+    support: string;
   };
 };
 
@@ -64,8 +75,11 @@ export const BLOG_LANG_META: Record<BlogLang, LangMeta> = {
       updated: 'Updated',
       ctaTitle: 'Track every expense in seconds',
       ctaText:
-        'Spendler is a simple expense tracker and budget app for iPhone. Free to download.',
+        'Spendler is a simple expense tracker and budget app for iPhone: log spending in seconds, set budgets and reach your savings goals.',
       ctaButton: 'Download on the App Store',
+      privacy: 'Privacy',
+      terms: 'Terms',
+      support: 'Support',
     },
   },
   de: {
@@ -88,8 +102,11 @@ export const BLOG_LANG_META: Record<BlogLang, LangMeta> = {
       updated: 'Aktualisiert',
       ctaTitle: 'Erfasse jede Ausgabe in Sekunden',
       ctaText:
-        'Spendler ist ein einfaches Haushaltsbuch für das iPhone, mit Budgets und Sparzielen. Kostenlos herunterladen.',
+        'Spendler ist ein einfaches Haushaltsbuch für das iPhone: Ausgaben in Sekunden erfassen, Budgets setzen und Sparziele erreichen.',
       ctaButton: 'Im App Store laden',
+      privacy: 'Datenschutz',
+      terms: 'Nutzungsbedingungen',
+      support: 'Support',
     },
   },
   ja: {
@@ -110,8 +127,11 @@ export const BLOG_LANG_META: Record<BlogLang, LangMeta> = {
       minRead: '分で読めます',
       updated: '更新日',
       ctaTitle: '支出の記録は数秒で',
-      ctaText: 'SpendlerはiPhone向けのシンプルな家計簿・予算管理アプリです。無料でダウンロードできます。',
+      ctaText: 'SpendlerはiPhone向けのシンプルな家計簿・予算管理アプリ。支出を数秒で記録し、予算と貯金目標を管理できます。',
       ctaButton: 'App Storeでダウンロード',
+      privacy: 'プライバシー',
+      terms: '利用規約',
+      support: 'サポート',
     },
   },
   fr: {
@@ -134,8 +154,11 @@ export const BLOG_LANG_META: Record<BlogLang, LangMeta> = {
       updated: 'Mis à jour',
       ctaTitle: 'Notez chaque dépense en quelques secondes',
       ctaText:
-        'Spendler est une application de budget simple pour iPhone. Téléchargement gratuit.',
+        'Spendler est une application de budget simple pour iPhone : notez vos dépenses en quelques secondes, fixez des budgets et atteignez vos objectifs d’épargne.',
       ctaButton: 'Télécharger dans l’App Store',
+      privacy: 'Confidentialité',
+      terms: 'Conditions',
+      support: 'Support',
     },
   },
 };
@@ -153,12 +176,28 @@ export type Post = {
   cover?: string;
   coverAlt?: string;
   draft: boolean;
+  scheduled: boolean;
   html: string;
   readingMinutes: number;
 };
 
 const CONTENT_DIR = path.join(process.cwd(), 'content', 'blog');
 const SHOW_DRAFTS = process.env.NODE_ENV !== 'production';
+const PUBLIC_DIR = path.join(process.cwd(), 'public');
+
+function todayUTC() {
+  return new Date().toISOString().slice(0, 10);
+}
+
+function coverIfExists(cover?: string) {
+  if (!cover) return undefined;
+  // Accept the image in any common format: /blog/x.webp also matches x.png, x.jpg, x.jpeg.
+  const base = cover.replace(/^\/+/, '').replace(/\.(webp|png|jpe?g)$/i, '');
+  for (const ext of ['webp', 'png', 'jpg', 'jpeg']) {
+    if (fs.existsSync(path.join(PUBLIC_DIR, `${base}.${ext}`))) return `/${base}.${ext}`;
+  }
+  return undefined;
+}
 
 function parseFrontmatter(raw: string) {
   const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
@@ -201,7 +240,9 @@ function loadPost(lang: BlogLang, file: string): Post | null {
     return null;
   }
   const draft = data.draft === 'true';
-  if (draft && !SHOW_DRAFTS) return null;
+  const scheduled = data.date > todayUTC();
+  if ((draft || scheduled) && !SHOW_DRAFTS) return null;
+  const cover = coverIfExists(data.cover);
   return {
     lang,
     slug,
@@ -212,23 +253,54 @@ function loadPost(lang: BlogLang, file: string): Post | null {
     updated: data.updated || undefined,
     keyword: data.keyword || undefined,
     translationKey: data.translationKey || undefined,
-    cover: data.cover || undefined,
-    coverAlt: data.coverAlt || undefined,
+    cover,
+    coverAlt: cover ? data.coverAlt || undefined : undefined,
     draft,
+    scheduled,
     html: marked.parse(body, { async: false }) as string,
     readingMinutes: readingMinutes(body, lang),
   };
 }
 
-export function getPosts(lang: BlogLang): Post[] {
+function loadLang(lang: BlogLang): Post[] {
   const dir = path.join(CONTENT_DIR, lang);
   if (!fs.existsSync(dir)) return [];
   return fs
     .readdirSync(dir)
     .filter((f) => f.endsWith('.md') && !f.startsWith('_'))
     .map((f) => loadPost(lang, f))
-    .filter((p): p is Post => p !== null)
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+    .filter((p): p is Post => p !== null);
+}
+
+const BLOG_LINK = /<a href="(\/(?:(?:de|ja|fr)\/)?blog\/[a-z0-9-]+)"[^>]*>([\s\S]*?)<\/a>/g;
+
+/**
+ * Links to posts that aren't live yet (scheduled for a later date) are turned
+ * into plain text, so a published post never links to a 404. They become real
+ * links automatically once the target post is published.
+ */
+function unlinkUnpublished(posts: Post[]): Post[] {
+  const live = new Set(posts.filter((p) => SHOW_DRAFTS || (!p.draft && !p.scheduled)).map((p) => p.url));
+  return posts.map((p) => ({
+    ...p,
+    html: p.html.replace(BLOG_LINK, (match, href: string, text: string) =>
+      live.has(href) ? match : text
+    ),
+  }));
+}
+
+let cache: Post[] | null = null;
+function loadAll(): Post[] {
+  if (cache && !SHOW_DRAFTS) return cache;
+  const all = unlinkUnpublished(BLOG_LANGS.flatMap((l) => loadLang(l)));
+  cache = all;
+  return all;
+}
+
+export function getPosts(lang: BlogLang): Post[] {
+  return loadAll()
+    .filter((p) => p.lang === lang)
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.slug.localeCompare(b.slug)));
 }
 
 export function getPost(lang: BlogLang, slug: string): Post | undefined {
@@ -236,7 +308,7 @@ export function getPost(lang: BlogLang, slug: string): Post | undefined {
 }
 
 export function getAllPosts(): Post[] {
-  return BLOG_LANGS.flatMap((lang) => getPosts(lang));
+  return loadAll();
 }
 
 /** Other-language versions of the same post (matched by translationKey). */

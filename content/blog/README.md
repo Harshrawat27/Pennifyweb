@@ -25,7 +25,7 @@ date: 2026-11-28
 updated: 2026-12-10            # optional
 keyword: budget categories      # optional, just for you
 translationKey: budget-categories   # optional, same value on each language version
-cover: /blog/budget-categories.jpg  # optional, put the image in public/blog/
+cover: /blog/en-budget-categories.webp  # optional, image in public/blog/ (any of .webp/.png/.jpg)
 coverAlt: Budget categories on a phone screen
 draft: true                     # optional, drafts only show in `npm run dev`
 ---
@@ -38,3 +38,18 @@ draft: true                     # optional, drafts only show in `npm run dev`
   version the same key. The site then tells Google they are translations (hreflang).
 
 Published posts are added to `sitemap.xml` automatically.
+
+## Scheduling
+
+A post whose `date` is in the future is hidden on the live site until that day
+(UTC). It goes live on the first deploy on or after its date. The daily cron in
+`vercel.json` triggers that deploy automatically once `DEPLOY_HOOK_URL` and
+`CRON_SECRET` are set in Vercel. Links to a post that isn't live yet show as
+plain text until it is.
+
+## Header images
+
+Save the image as `public/blog/<lang>-<slug>.png` (or .webp/.jpg). It appears
+automatically as the header and the social share image. Until it exists, the
+post simply has no header image. Prompts are in the "Publishing Queue" tab of
+the blog plan sheet.

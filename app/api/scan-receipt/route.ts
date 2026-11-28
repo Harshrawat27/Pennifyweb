@@ -23,10 +23,14 @@ interface ScanResult {
 
 export async function POST(req: NextRequest) {
   try {
-    const { imageBase64, mimeType = 'image/jpeg' } = await req.json() as {
+    const { imageBase64, mimeType = 'image/jpeg', language } = await req.json() as {
       imageBase64: string;
       mimeType?: string;
+      language?: string;
     };
+    // The note is written in the app's language; the merchant name stays as printed
+    const LANGUAGE_NAMES: Record<string, string> = { en: 'English', de: 'German', ja: 'Japanese', fr: 'French' };
+    const noteLanguage = LANGUAGE_NAMES[language ?? 'en'] ?? 'English';
 
     if (!imageBase64) {
       return NextResponse.json({ error: 'No image provided' }, { status: 400 });
@@ -56,7 +60,9 @@ export async function POST(req: NextRequest) {
   "isExpense": true,
   "note": "brief description of items or null"
 }
-Rules: amount must be a positive number. isExpense is almost always true for receipts. If you cannot read the receipt clearly, make your best guess.`,
+Rules: amount must be a positive number. isExpense is almost always true for receipts. If you cannot read the receipt clearly, make your best guess.
+Receipts can be from any country: amounts may use a decimal comma (12,50) or no decimals (¥1,200); dates may be DD.MM.YYYY, DD/MM/YYYY or YYYY年MM月DD日 — always output the date as YYYY-MM-DD and the amount as a plain number with a dot.
+Keep "title" as the merchant name printed on the receipt. Write "note" in ${noteLanguage}.`,
               },
             ],
           },

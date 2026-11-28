@@ -50,6 +50,7 @@ export default function BlogIndex({ lang }: { lang: BlogLang }) {
                       {post.readingMinutes} {meta.ui.minRead}
                     </span>
                     {post.draft && <span className='blog-draft'>DRAFT</span>}
+                    {!post.draft && post.scheduled && <span className='blog-draft'>SCHEDULED</span>}
                   </div>
                   <h2>{post.title}</h2>
                   <p>{post.description}</p>

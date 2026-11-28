@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description: 'Cómo Spendler recopila, usa y protege tus datos.',
   alternates: {
     canonical: '/es/privacy',
-    languages: { 'x-default': '/privacy', en: '/privacy', ar: '/ar/privacy', da: '/da/privacy', es: '/es/privacy', nl: '/nl/privacy', sv: '/sv/privacy' },
+    languages: { 'x-default': '/privacy', en: '/privacy', ar: '/ar/privacy', da: '/da/privacy', es: '/es/privacy', nl: '/nl/privacy', sv: '/sv/privacy', de: '/de/privacy', ja: '/ja/privacy', fr: '/fr/privacy' },
   },
   openGraph: { type: 'website', siteName: 'Spendler', locale: 'es_ES' },
 };

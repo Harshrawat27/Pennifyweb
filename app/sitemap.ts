@@ -1,6 +1,8 @@
 import type { MetadataRoute } from 'next';
-import { SITE_URL, LEGAL_LOCALES } from '@/lib/site';
+import { SITE_URL, LEGAL_LOCALES, HOME_LOCALES } from '@/lib/site';
 import { BLOG_LANG_META, BLOG_LANGS, getAllPosts, getPosts } from '@/lib/blog';
+
+export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -8,6 +10,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: url('/'), lastModified: now, changeFrequency: 'weekly', priority: 1 },
+    ...HOME_LOCALES.map((l) => ({
+      url: url(`/${l}`),
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    })),
     { url: url('/support'), changeFrequency: 'monthly', priority: 0.5 },
     { url: url('/privacy'), changeFrequency: 'yearly', priority: 0.3 },
     { url: url('/terms'), changeFrequency: 'yearly', priority: 0.3 },
@@ -19,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Only list a blog index once it has at least one published post.
   const blogIndexes: MetadataRoute.Sitemap = BLOG_LANGS.filter(
-    (l) => getPosts(l).some((p) => !p.draft)
+    (l) => getPosts(l).some((p) => !p.draft && !p.scheduled)
   ).map((l) => ({
     url: url(BLOG_LANG_META[l].basePath),
     lastModified: now,
@@ -28,7 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const posts: MetadataRoute.Sitemap = getAllPosts()
-    .filter((p) => !p.draft)
+    .filter((p) => !p.draft && !p.scheduled)
     .map((p) => ({
       url: url(p.url),
       lastModified: new Date(`${p.updated || p.date}T00:00:00Z`),

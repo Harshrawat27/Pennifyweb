@@ -16,7 +16,7 @@ export function blogIndexMetadata(lang: BlogLang): Metadata {
   const meta = BLOG_LANG_META[lang];
   const languages: Record<string, string> = { 'x-default': BLOG_LANG_META.en.basePath };
   for (const l of BLOG_LANGS) languages[BLOG_LANG_META[l].htmlLang] = BLOG_LANG_META[l].basePath;
-  const hasPosts = getPosts(lang).some((p) => !p.draft);
+  const hasPosts = getPosts(lang).some((p) => !p.draft && !p.scheduled);
   return {
     title: meta.ui.indexTitle,
     description: meta.ui.indexDescription,
@@ -80,6 +80,6 @@ export function blogPostMetadata(lang: BlogLang, slug: string): Metadata {
       description: post.description,
       images: [image],
     },
-    robots: post.draft ? { index: false, follow: false } : undefined,
+    robots: post.draft || post.scheduled ? { index: false, follow: false } : undefined,
   };
 }
