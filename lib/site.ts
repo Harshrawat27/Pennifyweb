@@ -6,6 +6,19 @@ export const SITE_URL = 'https://spendler.app';
 export const SITE_NAME = 'Spendler';
 export const APP_STORE_ID = '6760784989';
 export const APP_STORE_URL = `https://apps.apple.com/app/spendler/id${APP_STORE_ID}`;
+// App Store campaign tracking. Paste your provider token here (App Store Connect →
+// Analytics → Acquisition → Campaigns → "Generate a campaign link" → the number after pt=).
+// While it's empty, links stay plain and nothing breaks.
+export const APP_STORE_PROVIDER_TOKEN = '128666521';
+
+/** App Store link tagged with a campaign name (shown under Campaigns in App Store Connect). */
+export function appStoreUrl(campaign?: string) {
+  if (!campaign || !APP_STORE_PROVIDER_TOKEN) return APP_STORE_URL;
+  // Apple allows campaign names up to 40 characters.
+  const ct = campaign.slice(0, 40);
+  return `https://apps.apple.com/app/apple-store/id${APP_STORE_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct=${encodeURIComponent(ct)}&mt=8`;
+}
+
 export const TWITTER_HANDLE = '@Harshrwt27';
 export const SUPPORT_EMAIL = 'support@spendler.app';
 

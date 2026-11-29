@@ -21,7 +21,7 @@ Logging each purchase as you make it is the simplest anti-overspending tool ther
 
 ## 3. Set category limits
 
-One big monthly budget is easy to blow without noticing. Separate limits for groceries, eating out and shopping show you exactly where you're overspending, while there's still time to adjust.
+One big monthly budget is easy to blow without noticing. Separate limits for groceries, eating out and shopping show you exactly where you're overspending, while there's still time to adjust. In Spendler, you can set a monthly budget plus a budget for each category, and see what's left in each one every time you log a purchase.
 
 <figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler category budgets with amount left in each" width="280" loading="lazy"><figcaption>Category budgets show what's left before you overspend.</figcaption></figure>
 

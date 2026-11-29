@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import BlogShell from './BlogShell';
 import JsonLd from '@/components/JsonLd';
-import { APP_STORE_URL, SITE_NAME, SITE_URL } from '@/lib/site';
+import { appStoreUrl, SITE_NAME, SITE_URL } from '@/lib/site';
 import { BLOG_LANG_META, formatDate, type Post } from '@/lib/blog';
 
 export default function BlogPostView({ post }: { post: Post }) {
@@ -92,7 +92,7 @@ export default function BlogPostView({ post }: { post: Post }) {
             <p className='blog-cta-title'>{meta.ui.ctaTitle}</p>
             <p className='blog-cta-text'>{meta.ui.ctaText}</p>
           </div>
-          <a href={APP_STORE_URL} target='_blank' rel='noopener noreferrer'>
+          <a href={appStoreUrl(`blog_${post.lang}_${post.slug}`)} target='_blank' rel='noopener noreferrer'>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src='/applestore.svg' alt={meta.ui.ctaButton} height={48} className='blog-cta-badge' />
           </a>

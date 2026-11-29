@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { APP_STORE_URL } from '@/lib/site';
+import { appStoreUrl } from '@/lib/site';
 import { BLOG_LANG_META, BLOG_LANGS, type BlogLang } from '@/lib/blog';
 
 export default function BlogShell({
@@ -24,7 +24,7 @@ export default function BlogShell({
             <Link href={meta.basePath}>Blog</Link>
             <a
               className='blog-nav-cta'
-              href={APP_STORE_URL}
+              href={appStoreUrl(`blog_${lang}_nav`)}
               target='_blank'
               rel='noopener noreferrer'
             >
