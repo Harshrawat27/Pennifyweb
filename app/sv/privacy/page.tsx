@@ -126,7 +126,7 @@ export default function PrivacyPolicy() {
               Integritetspolicy
             </h1>
             <p style={{ fontSize: 15, color: '#a3a3a3', margin: 0 }}>
-              Senast uppdaterad: 23 mars 2026
+              Senast uppdaterad: 2 december 2026
             </p>
           </div>
 
@@ -348,8 +348,21 @@ export default function PrivacyPolicy() {
                 <strong>Deras integritetspolicy:</strong> apple.com/legal/privacy
               </p>
             </SubSection>
+            <SubSection title='Webbanalys (spendler.app)'>
+              <p>
+                <strong>Vad de tar emot:</strong> Visade sidor på vår webbplats, klick på App Store-knappar, webbplatsen du kom från, typ av webbläsare och ungefärligt land.
+                <br />
+                <strong>Vilka:</strong> PostHog (produktanalys) och Vercel Web Analytics (webbhotell).
+                <br />
+                <strong>Varför:</strong> För att förstå vilka sidor som är användbara och hur besökare hittar appen.
+                <br />
+                <strong>Inga cookies:</strong> Båda fungerar utan cookies eller lokal lagring. PostHog använder din IP-adress bara kortvarigt för att skapa en anonym besökarkod som ändras varje dag. Vi skapar inga profiler och följer dig inte på andra webbplatser. Detta gäller endast webbplatsen, inte appen.
+                <br />
+                <strong>Deras integritetspolicyer:</strong> posthog.com/privacy · vercel.com/legal/privacy-policy
+              </p>
+            </SubSection>
             <p>
-              Vi använder inte Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry eller någon beteendeanalystjänst.
+              Själva Spendler-appen använder inte Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry eller någon beteendeanalystjänst.
             </p>
           </Section>
 

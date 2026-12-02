@@ -19,6 +19,9 @@ export function appStoreUrl(campaign?: string) {
   return `https://apps.apple.com/app/apple-store/id${APP_STORE_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct=${encodeURIComponent(ct)}&mt=8`;
 }
 
+// PostHog "Spendler" project (public, client-side key — safe to commit).
+export const POSTHOG_KEY = 'phc_sJqpcqA4e2hpWgis9B4N5xTxnHGpzZuYFfWXu6mXWZN6';
+
 export const TWITTER_HANDLE = '@Harshrwt27';
 export const SUPPORT_EMAIL = 'support@spendler.app';
 

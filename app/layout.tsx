@@ -4,6 +4,7 @@ import { ConvexClientProvider } from '@/components/ConvexClientProvider';
 import { getToken } from '@/lib/auth-server';
 import './globals.css';
 import { Analytics } from '@vercel/analytics/next';
+import PostHogAnalytics from '@/components/PostHogAnalytics';
 import {
   APP_STORE_ID,
   DEFAULT_DESCRIPTION,
@@ -61,6 +62,7 @@ export default async function RootLayout({
           {children}
         </ConvexClientProvider>
         <Analytics />
+        <PostHogAnalytics />
       </body>
     </html>
   );

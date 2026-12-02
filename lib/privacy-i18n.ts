@@ -10,7 +10,7 @@ export const PRIVACY_DE: PrivacyDocContent = {
   download: 'App laden',
   eyebrow: 'Rechtliches',
   title: 'Datenschutzerklärung',
-  updated: 'Zuletzt aktualisiert: 23. März 2026',
+  updated: 'Zuletzt aktualisiert: 2. Dezember 2026',
   translationNote:
     'Dies ist eine Übersetzung. Bei Abweichungen gilt die [englische Fassung](/privacy).',
   intro: [
@@ -172,7 +172,17 @@ export const PRIVACY_DE: PrivacyDocContent = {
             '**Datenschutzerklärung:** [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)',
           ],
         },
-        'Wir nutzen weder Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry noch andere Dienste zur Verhaltensanalyse.',
+        {
+          sub: 'Website-Analyse (spendler.app)',
+          blocks: [
+            '**Was sie erhalten:** Aufgerufene Seiten unserer Website, Klicks auf App-Store-Buttons, die Website, von der du kommst, Browsertyp und ungefähres Land.',
+            '**Wer:** PostHog (Produktanalyse) und Vercel Web Analytics (Website-Hosting).',
+            '**Warum:** Um zu verstehen, welche Seiten hilfreich sind und wie Besucher die App finden.',
+            '**Keine Cookies:** Beide Dienste arbeiten ohne Cookies und ohne lokalen Speicher. PostHog nutzt deine IP-Adresse nur kurz, um einen anonymen Besucher-Code zu bilden, der sich jeden Tag ändert. Wir erstellen keine Profile und verfolgen dich nicht über andere Websites. Das gilt nur für die Website, nicht für die App.',
+            '**Datenschutzerklärungen:** [posthog.com/privacy](https://posthog.com/privacy) · [vercel.com/legal/privacy-policy](https://vercel.com/legal/privacy-policy)',
+          ],
+        },
+        'Die Spendler-App selbst nutzt weder Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry noch andere Dienste zur Verhaltensanalyse.',
       ],
     },
     {
@@ -302,7 +312,7 @@ export const PRIVACY_JA: PrivacyDocContent = {
   download: 'アプリを入手',
   eyebrow: '法的情報',
   title: 'プライバシーポリシー',
-  updated: '最終更新日：2026年3月23日',
+  updated: '最終更新日：2026年12月2日',
   translationNote: '本ページは翻訳です。内容に相違がある場合は[英語版](/privacy)が優先されます。',
   intro: [
     'Spendlerは個人向けの家計管理アプリです。ユーザーの皆さまから大切なお金の情報をお預かりしていることを、私たちは真剣に受け止めています。このポリシーでは、私たちがどのような情報を収集し、なぜ収集し、どこに保存し、決して何をしないのかを具体的にご説明します。',
@@ -463,7 +473,17 @@ export const PRIVACY_JA: PrivacyDocContent = {
             '**プライバシーポリシー：** [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)',
           ],
         },
-        'Google Analytics、Firebase Analytics、Mixpanel、Amplitude、Sentryなどの行動分析サービスは一切使用していません。',
+        {
+          sub: 'ウェブサイトのアクセス解析（spendler.app）',
+          blocks: [
+            '**受け取る情報：** ウェブサイトで閲覧されたページ、App Storeボタンのクリック、参照元のウェブサイト、ブラウザの種類、おおよその国。',
+            '**提供元：** PostHog（プロダクト分析）とVercel Web Analytics（ウェブサイトのホスティング）。',
+            '**理由：** どのページが役立っているか、訪問者がどのようにアプリを見つけているかを把握するため。',
+            '**Cookie不使用：** どちらもCookieやローカルストレージを使用しません。PostHogはIPアドレスを一時的にのみ使用し、毎日変わる匿名の訪問者コードを作成します。個人のプロフィールを作成したり、他のウェブサイトをまたいで追跡したりすることはありません。これはウェブサイトのみに適用され、アプリには適用されません。',
+            '**プライバシーポリシー：** [posthog.com/privacy](https://posthog.com/privacy) · [vercel.com/legal/privacy-policy](https://vercel.com/legal/privacy-policy)',
+          ],
+        },
+        'Spendlerアプリ自体では、Google Analytics、Firebase Analytics、Mixpanel、Amplitude、Sentryなどの行動分析サービスは一切使用していません。',
       ],
     },
     {
@@ -593,7 +613,7 @@ export const PRIVACY_FR: PrivacyDocContent = {
   download: 'Télécharger',
   eyebrow: 'Mentions légales',
   title: 'Politique de confidentialité',
-  updated: 'Dernière mise à jour : 23 mars 2026',
+  updated: 'Dernière mise à jour : 2 décembre 2026',
   translationNote:
     'Ceci est une traduction. En cas de divergence, la [version anglaise](/privacy) fait foi.',
   intro: [
@@ -755,7 +775,17 @@ export const PRIVACY_FR: PrivacyDocContent = {
             '**Leur politique de confidentialité :** [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)',
           ],
         },
-        'Nous n’utilisons ni Google Analytics, ni Firebase Analytics, ni Mixpanel, ni Amplitude, ni Sentry, ni aucun autre service d’analyse comportementale.',
+        {
+          sub: 'Mesure d’audience du site (spendler.app)',
+          blocks: [
+            '**Ce qu’ils reçoivent :** les pages consultées sur notre site, les clics sur les boutons App Store, le site d’où vous venez, le type de navigateur et le pays approximatif.',
+            '**Qui :** PostHog (analyse de produit) et Vercel Web Analytics (hébergement du site).',
+            '**Pourquoi :** comprendre quelles pages sont utiles et comment les visiteurs découvrent l’application.',
+            '**Sans cookies :** ces deux services fonctionnent sans cookies ni stockage local. PostHog n’utilise votre adresse IP qu’un bref instant pour créer un code visiteur anonyme qui change chaque jour. Nous ne créons pas de profils et ne vous suivons pas sur d’autres sites. Cela concerne uniquement le site web, pas l’application.',
+            '**Leurs politiques de confidentialité :** [posthog.com/privacy](https://posthog.com/privacy) · [vercel.com/legal/privacy-policy](https://vercel.com/legal/privacy-policy)',
+          ],
+        },
+        'L’application Spendler elle-même n’utilise ni Google Analytics, ni Firebase Analytics, ni Mixpanel, ni Amplitude, ni Sentry, ni aucun autre service d’analyse comportementale.',
       ],
     },
     {
