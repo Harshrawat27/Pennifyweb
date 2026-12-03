@@ -10,7 +10,7 @@ export const PRIVACY_DE: PrivacyDocContent = {
   download: 'App laden',
   eyebrow: 'Rechtliches',
   title: 'Datenschutzerklärung',
-  updated: 'Zuletzt aktualisiert: 2. Dezember 2026',
+  updated: 'Zuletzt aktualisiert: 3. Dezember 2026',
   translationNote:
     'Dies ist eine Übersetzung. Bei Abweichungen gilt die [englische Fassung](/privacy).',
   intro: [
@@ -182,7 +182,7 @@ export const PRIVACY_DE: PrivacyDocContent = {
             '**Datenschutzerklärungen:** [posthog.com/privacy](https://posthog.com/privacy) · [vercel.com/legal/privacy-policy](https://vercel.com/legal/privacy-policy)',
           ],
         },
-        'Die Spendler-App selbst nutzt weder Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry noch andere Dienste zur Verhaltensanalyse.',
+        '**App-Analyse (PostHog):** In der App zählen wir einige wenige anonyme Ereignisse: App geöffnet, welcher Einführungsbildschirm erreicht wurde, Anmeldebildschirm angezeigt, Abo-Bildschirm angezeigt oder geschlossen und Abo gekauft (nur die Art des Abos). Diese Ereignisse enthalten niemals Beträge, Buchungen, Kategorien, Notizen, deinen Namen, deine E-Mail-Adresse oder etwas, das du eingibst. Sie sind nicht mit deinem Konto verknüpft und werden nie für Werbung oder Tracking verwendet. Du kannst das jederzeit unter Einstellungen → Anonyme Nutzungsdaten teilen ausschalten. Wir nutzen weder Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry noch andere Analysedienste.',
       ],
     },
     {
@@ -312,7 +312,7 @@ export const PRIVACY_JA: PrivacyDocContent = {
   download: 'アプリを入手',
   eyebrow: '法的情報',
   title: 'プライバシーポリシー',
-  updated: '最終更新日：2026年12月2日',
+  updated: '最終更新日：2026年12月3日',
   translationNote: '本ページは翻訳です。内容に相違がある場合は[英語版](/privacy)が優先されます。',
   intro: [
     'Spendlerは個人向けの家計管理アプリです。ユーザーの皆さまから大切なお金の情報をお預かりしていることを、私たちは真剣に受け止めています。このポリシーでは、私たちがどのような情報を収集し、なぜ収集し、どこに保存し、決して何をしないのかを具体的にご説明します。',
@@ -483,7 +483,7 @@ export const PRIVACY_JA: PrivacyDocContent = {
             '**プライバシーポリシー：** [posthog.com/privacy](https://posthog.com/privacy) · [vercel.com/legal/privacy-policy](https://vercel.com/legal/privacy-policy)',
           ],
         },
-        'Spendlerアプリ自体では、Google Analytics、Firebase Analytics、Mixpanel、Amplitude、Sentryなどの行動分析サービスは一切使用していません。',
+        '**アプリの利用状況の分析（PostHog）：** アプリ内では、いくつかの匿名イベントのみを集計しています：アプリの起動、どの初期設定画面まで進んだか、サインイン画面の表示、サブスクリプション画面の表示・終了、サブスクリプションの購入（プランの種類のみ）。これらのイベントには、金額、取引、費目、メモ、お名前、メールアドレス、入力した内容は一切含まれません。アカウントとは紐づけられず、広告やトラッキングに使われることもありません。設定 →「匿名の利用データを共有」からいつでもオフにできます。Google Analytics、Firebase Analytics、Mixpanel、Amplitude、Sentryなど、その他の分析サービスは使用していません。',
       ],
     },
     {
@@ -613,7 +613,7 @@ export const PRIVACY_FR: PrivacyDocContent = {
   download: 'Télécharger',
   eyebrow: 'Mentions légales',
   title: 'Politique de confidentialité',
-  updated: 'Dernière mise à jour : 2 décembre 2026',
+  updated: 'Dernière mise à jour : 3 décembre 2026',
   translationNote:
     'Ceci est une traduction. En cas de divergence, la [version anglaise](/privacy) fait foi.',
   intro: [
@@ -785,7 +785,7 @@ export const PRIVACY_FR: PrivacyDocContent = {
             '**Leurs politiques de confidentialité :** [posthog.com/privacy](https://posthog.com/privacy) · [vercel.com/legal/privacy-policy](https://vercel.com/legal/privacy-policy)',
           ],
         },
-        'L’application Spendler elle-même n’utilise ni Google Analytics, ni Firebase Analytics, ni Mixpanel, ni Amplitude, ni Sentry, ni aucun autre service d’analyse comportementale.',
+        '**Mesure d’utilisation de l’application (PostHog) :** dans l’application, nous comptons quelques événements anonymes : ouverture de l’application, écran d’introduction atteint, écran de connexion affiché, écran d’abonnement affiché ou fermé et abonnement acheté (type de formule uniquement). Ces événements ne contiennent jamais de montants, de transactions, de catégories, de notes, votre nom, votre e-mail ni ce que vous saisissez. Ils ne sont pas liés à votre compte et ne servent jamais à la publicité ni au pistage. Vous pouvez désactiver cette mesure à tout moment dans Réglages → Partager des données d’utilisation anonymes. Nous n’utilisons ni Google Analytics, ni Firebase Analytics, ni Mixpanel, ni Amplitude, ni Sentry, ni aucun autre service d’analyse.',
       ],
     },
     {

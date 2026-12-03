@@ -126,7 +126,7 @@ export default function PrivacyPolicy() {
               Integritetspolicy
             </h1>
             <p style={{ fontSize: 15, color: '#a3a3a3', margin: 0 }}>
-              Senast uppdaterad: 2 december 2026
+              Senast uppdaterad: 3 december 2026
             </p>
           </div>
 
@@ -362,7 +362,7 @@ export default function PrivacyPolicy() {
               </p>
             </SubSection>
             <p>
-              Själva Spendler-appen använder inte Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry eller någon beteendeanalystjänst.
+              <strong>Appanalys (PostHog):</strong> I appen räknar vi några anonyma händelser: appen öppnad, vilken introduktionsskärm som nåddes, inloggningsskärm visad, prenumerationsskärm visad eller stängd och prenumeration köpt (endast typ av plan). Händelserna innehåller aldrig belopp, transaktioner, kategorier, anteckningar, ditt namn, din e-post eller något du skriver. De är inte kopplade till ditt konto och används aldrig för annonser eller spårning. Du kan stänga av detta när som helst under Inställningar → Dela anonym användningsdata. Vi använder inte Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry eller någon annan analystjänst.
             </p>
           </Section>
 

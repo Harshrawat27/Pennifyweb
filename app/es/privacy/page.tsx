@@ -126,7 +126,7 @@ export default function PrivacyPolicy() {
               Política de Privacidad
             </h1>
             <p style={{ fontSize: 15, color: '#a3a3a3', margin: 0 }}>
-              Última actualización: 2 de diciembre de 2026
+              Última actualización: 3 de diciembre de 2026
             </p>
           </div>
 
@@ -362,7 +362,7 @@ export default function PrivacyPolicy() {
               </p>
             </SubSection>
             <p>
-              La propia app de Spendler no usa Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry ni ningún servicio de análisis de comportamiento.
+              <strong>Analítica de la app (PostHog):</strong> En la app contamos algunos eventos anónimos: app abierta, qué pantalla de introducción se alcanzó, pantalla de inicio de sesión mostrada, pantalla de suscripción mostrada o cerrada y suscripción comprada (solo el plan). Estos eventos nunca contienen importes, transacciones, categorías, notas, tu nombre, tu correo ni nada de lo que escribes. No están vinculados a tu cuenta y nunca se usan para publicidad ni seguimiento. Puedes desactivarlo en cualquier momento en Ajustes → Compartir datos de uso anónimos. No usamos Google Analytics, Firebase Analytics, Mixpanel, Amplitude, Sentry ni ningún otro servicio de análisis.
             </p>
           </Section>
 
