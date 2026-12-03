@@ -92,6 +92,7 @@ export default defineSchema({
         v.literal('none'),
         v.literal('monthly'),
         v.literal('yearly'),
+        v.literal('lifetime'), // one-time purchase (spendler_lifetime), never expires
         v.literal('expired')
       )
     ),

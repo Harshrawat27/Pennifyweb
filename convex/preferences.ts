@@ -69,6 +69,7 @@ export const updateSubscription = mutation({
       v.literal('none'),
       v.literal('monthly'),
       v.literal('yearly'),
+      v.literal('lifetime'),
       v.literal('expired')
     ),
     subscriptionExpiresAt: v.optional(v.string()),
@@ -80,6 +81,9 @@ export const updateSubscription = mutation({
       .withIndex('by_user', (q) => q.eq('userId', userId))
       .first();
     if (existing) {
+      // Lifetime is permanent: a later event from an old monthly/yearly plan
+      // (e.g. its EXPIRATION) must never downgrade a lifetime buyer.
+      if (existing.subscriptionStatus === 'lifetime' && subscriptionStatus !== 'lifetime') return;
       const patch: Record<string, unknown> = { subscriptionStatus };
       if (subscriptionExpiresAt !== undefined) patch.subscriptionExpiresAt = subscriptionExpiresAt;
       await ctx.db.patch(existing._id, patch);
@@ -95,6 +99,7 @@ export const updateSubscriptionFromWebhook = mutation({
       v.literal('none'),
       v.literal('monthly'),
       v.literal('yearly'),
+      v.literal('lifetime'),
       v.literal('expired')
     ),
     subscriptionExpiresAt: v.optional(v.string()),
@@ -105,6 +110,9 @@ export const updateSubscriptionFromWebhook = mutation({
       .withIndex('by_user', (q) => q.eq('userId', userId))
       .first();
     if (existing) {
+      // Lifetime is permanent: a later event from an old monthly/yearly plan
+      // (e.g. its EXPIRATION) must never downgrade a lifetime buyer.
+      if (existing.subscriptionStatus === 'lifetime' && subscriptionStatus !== 'lifetime') return;
       const patch: Record<string, unknown> = { subscriptionStatus };
       if (subscriptionExpiresAt !== undefined) patch.subscriptionExpiresAt = subscriptionExpiresAt;
       await ctx.db.patch(existing._id, patch);

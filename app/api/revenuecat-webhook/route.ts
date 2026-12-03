@@ -12,13 +12,19 @@ const ACTIVE_EVENTS = new Set([
   'PRODUCT_CHANGE',
   'UNCANCELLATION',
 ]);
+// One-time purchases (spendler_lifetime) arrive as NON_RENEWING_PURCHASE
+const ONE_TIME_EVENTS = new Set(['NON_RENEWING_PURCHASE']);
 const EXPIRED_EVENTS = new Set(['EXPIRATION']);
 const TRANSFER_EVENTS = new Set(['TRANSFER']);
 
 function getSubStatus(
   eventType: string,
   productId: string
-): 'monthly' | 'yearly' | 'expired' | null {
+): 'monthly' | 'yearly' | 'lifetime' | 'expired' | null {
+  if (productId.includes('lifetime')) {
+    // Lifetime never expires; only the purchase itself matters
+    return ONE_TIME_EVENTS.has(eventType) || ACTIVE_EVENTS.has(eventType) ? 'lifetime' : null;
+  }
   if (EXPIRED_EVENTS.has(eventType)) return 'expired';
   if (ACTIVE_EVENTS.has(eventType)) {
     if (productId.includes('yearly')) return 'yearly';
