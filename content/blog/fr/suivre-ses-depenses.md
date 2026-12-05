@@ -57,7 +57,7 @@ Pour aller plus vite :
 - Enregistrez les paiements récurrents une seule fois, comme abonnements
 - Notez aussi les paiements en espèces
 
-<figure class="app-shot"><img src="/home-page.webp" alt="Écran d'accueil de Spendler avec les dépenses du mois et le budget restant" width="280" loading="lazy"><figcaption>Une dépense saisie, et le total du mois est à jour.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/home-page.webp" alt="Écran d'accueil de Spendler avec les dépenses du mois et le budget restant" width="280" loading="lazy"><figcaption>Une dépense saisie, et le total du mois est à jour.</figcaption></figure>
 
 ## Faire le point une fois par semaine
 

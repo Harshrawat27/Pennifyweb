@@ -78,7 +78,7 @@ Revenus − charges fixes = ce qui vous reste pour les dépenses variables et l'
 
 Dans Spendler, la liste des abonnements regroupe vos paiements récurrents avec leur coût mensuel total et vous prévient la veille de chaque prélèvement. Pour les charges variables, les budgets par catégorie montrent ce qu'il vous reste, et les rapports permettent de comparer les mois entre eux.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Liste des abonnements dans Spendler" width="280" loading="lazy"><figcaption>Vos charges récurrentes au même endroit, avec le coût mensuel total.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/track-subscriptions.webp" alt="Liste des abonnements dans Spendler" width="280" loading="lazy"><figcaption>Vos charges récurrentes au même endroit, avec le coût mensuel total.</figcaption></figure>
 
 ## En résumé
 

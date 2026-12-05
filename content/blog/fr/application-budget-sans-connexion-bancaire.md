@@ -58,7 +58,7 @@ Spendler est entièrement pensé pour une saisie manuelle ultra-rapide. Vous enr
 - Plus de 25 devises, pratique en voyage
 - Aucune connexion bancaire, aucune revente de vos données
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Liste des dépenses du mois dans Spendler" width="280" loading="lazy"><figcaption>Toutes les dépenses du mois, regroupées par jour.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/monthly-transactions.webp" alt="Liste des dépenses du mois dans Spendler" width="280" loading="lazy"><figcaption>Toutes les dépenses du mois, regroupées par jour.</figcaption></figure>
 
 Pour comparer avec d'autres applis, consultez notre sélection d'[applications de gestion de budget](/fr/blog/application-gestion-budget).
 

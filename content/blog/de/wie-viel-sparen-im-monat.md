@@ -72,7 +72,7 @@ Besser 5 % jeden Monat als 20 % für zwei Monate und dann gar nichts. Erhöhe di
 
 In Spendler legst du [Sparziele](/de/blog/sparziele-erreichen) mit Zielbetrag an und siehst, wie sie sich füllen. Monats- und Kategorie-Budgets zeigen dir, wie viel Spielraum du noch hast, und die Berichte verraten, wo sich zusätzlich etwas sparen lässt.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele und Budgets" width="280" loading="lazy"><figcaption>Sparziele und Budgets nebeneinander.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele und Budgets" width="280" loading="lazy"><figcaption>Sparziele und Budgets nebeneinander.</figcaption></figure>
 
 ## Die kurze Antwort
 

@@ -68,7 +68,7 @@ Ein Impulskauf ist kein Weltuntergang. Prüfe, ob du ihn zurückgeben kannst, tr
 
 In Spendler trägst du jede Ausgabe in Sekunden ein, per Tippen, Sprache oder Kassenbon-Scan, und kannst eine Notiz hinzufügen. Leg dir eine Kategorie wie „Spontankäufe“ an und setze ein Kategoriebudget. In den Berichten siehst du, wie viel du monatlich spontan ausgibst und ob es weniger wird.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Kategoriebudgets" width="280" loading="lazy"><figcaption>Ein festes Budget für spontane Käufe.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Kategoriebudgets" width="280" loading="lazy"><figcaption>Ein festes Budget für spontane Käufe.</figcaption></figure>
 
 ## Fazit
 

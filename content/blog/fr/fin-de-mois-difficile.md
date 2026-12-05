@@ -64,7 +64,7 @@ Si vous avez plusieurs crédits ou des dettes qui s'accumulent, ne restez pas se
 
 Avec Spendler, vous fixez un budget mensuel et des budgets par catégorie, et vous savez à chaque instant combien il vous reste. Vous notez une dépense en quelques secondes, en tapant, à la voix ou en scannant le ticket. Vos abonnements apparaissent avec leur total mensuel, et Spendler vous prévient la veille de chaque prélèvement.
 
-<figure class="app-shot"><img src="/home-page.webp" alt="Accueil Spendler avec le budget restant" width="280" loading="lazy"><figcaption>Ce qu'il vous reste, à tout moment du mois.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/home-page.webp" alt="Accueil Spendler avec le budget restant" width="280" loading="lazy"><figcaption>Ce qu'il vous reste, à tout moment du mois.</figcaption></figure>
 
 ## En résumé
 

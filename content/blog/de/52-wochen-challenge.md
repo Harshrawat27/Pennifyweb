@@ -72,7 +72,7 @@ Gerade gegen Ende braucht es pro Woche 40–50 €. Schau, wo du sparen kannst: 
 
 Leg in Spendler ein Sparziel über 1.378 € an und trag jede Woche deinen Betrag ein. Der Fortschrittsbalken zeigt dir, wie nah du dem Ziel bist. Mit deinen Budgets daneben siehst du, wie viel in dieser Woche drin ist.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziel mit Fortschritt" width="280" loading="lazy"><figcaption>Die 52-Wochen-Challenge als Sparziel.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziel mit Fortschritt" width="280" loading="lazy"><figcaption>Die 52-Wochen-Challenge als Sparziel.</figcaption></figure>
 
 ## Fazit
 

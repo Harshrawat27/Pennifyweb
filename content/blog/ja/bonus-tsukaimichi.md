@@ -72,7 +72,7 @@ coverAlt: 封筒に入ったボーナスと、3つに分けられた貯金箱
 
 Spendlerでは、「生活防衛資金」「車検」「旅行」などの貯金目標を作って、目標金額と進み具合を管理できます。ボーナスを分けたら、それぞれの目標に入金を記録するだけ。ご褒美として使ったお金も数秒で記録でき、月の予算に対してどれくらい使ったかをホーム画面で確認できます。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの予算と貯金目標の画面。目標ごとに進み具合が表示されている" width="280" loading="lazy"><figcaption>貯金目標ごとに、目標金額と進み具合を確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの予算と貯金目標の画面。目標ごとに進み具合が表示されている" width="280" loading="lazy"><figcaption>貯金目標ごとに、目標金額と進み具合を確認できます。</figcaption></figure>
 
 ## まとめ
 

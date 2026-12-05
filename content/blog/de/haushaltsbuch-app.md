@@ -83,7 +83,7 @@ Spendler ist eine Haushaltsbuch-App für das iPhone, die bewusst **ohne Bankverb
 - **Gut für:** alle, die bewusster mit Geld umgehen wollen, viel bar bezahlen oder ihre Bankdaten nicht teilen möchten
 - **Weniger gut für:** alle, die gar nichts selbst eintragen wollen; Android-Nutzer (nur iPhone)
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Spendler Buchungsliste mit Ausgaben nach Tagen sortiert" width="280" loading="lazy"><figcaption>Alle Ausgaben des Monats in einer Liste – auch Bargeld.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/monthly-transactions.webp" alt="Spendler Buchungsliste mit Ausgaben nach Tagen sortiert" width="280" loading="lazy"><figcaption>Alle Ausgaben des Monats in einer Liste – auch Bargeld.</figcaption></figure>
 
 ## Vergleichstabelle
 

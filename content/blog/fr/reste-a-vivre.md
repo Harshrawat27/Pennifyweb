@@ -109,7 +109,7 @@ Chaque nouvel abonnement ou crédit réduit votre reste à vivre pour des année
 
 Dans Spendler, vous enregistrez vos charges fixes comme paiements récurrents (montant, fréquence, date d'échéance), et l'application calcule le total mensuel de vos dépenses récurrentes. Vous voyez ainsi en un coup d'œil ce qu'il vous reste pour la vie courante. Les dépenses variables se notent en quelques secondes, et le budget mensuel affiché sur l'écran d'accueil vous indique combien il vous reste jusqu'à la fin du mois.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Liste des paiements récurrents dans Spendler avec total mensuel" width="280" loading="lazy"><figcaption>Vos charges récurrentes et leur total mensuel.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/track-subscriptions.webp" alt="Liste des paiements récurrents dans Spendler avec total mensuel" width="280" loading="lazy"><figcaption>Vos charges récurrentes et leur total mensuel.</figcaption></figure>
 
 ## Conclusion
 

@@ -51,7 +51,7 @@ Richte für jedes Ziel einen Dauerauftrag direkt nach dem Gehaltseingang ein. Vi
 
 Motivation entsteht durch Fortschritt. Ein Balken, der sich langsam füllt, motiviert mehr als ein Kontostand.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele mit Fortschrittsbalken" width="280" loading="lazy"><figcaption>Sparziele mit Fortschritt, direkt neben deinen Budgets.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele mit Fortschrittsbalken" width="280" loading="lazy"><figcaption>Sparziele mit Fortschritt, direkt neben deinen Budgets.</figcaption></figure>
 
 In Spendler legst du für jedes Ziel einen Zielbetrag fest und siehst, wie weit du schon bist. Da deine Budgets in derselben App sind, erkennst du auch sofort, ob diesen Monat noch etwas extra fürs Ziel drin ist.
 

@@ -88,7 +88,7 @@ Spendlerは、広告なしのサブスクリプション（月額または年額
 
 最新の価格はApp Storeで確認できます。
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendlerのサブスク管理画面。毎月の固定費と次回更新日が表示されている" width="280" loading="lazy"><figcaption>サブスクや固定費を一覧で管理できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/track-subscriptions.webp" alt="Spendlerのサブスク管理画面。毎月の固定費と次回更新日が表示されている" width="280" loading="lazy"><figcaption>サブスクや固定費を一覧で管理できます。</figcaption></figure>
 
 ## まとめ
 

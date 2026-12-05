@@ -65,7 +65,7 @@ Pour savoir combien il vous reste réellement après les charges, consultez notr
 
 Vous aimez le principe mais vous payez surtout par carte ? Utilisez des enveloppes numériques. Dans Spendler, vous créez un budget par catégorie. Chaque dépense enregistrée est déduite de la bonne catégorie, et vous voyez à tout moment ce qu'il reste « dans l'enveloppe ». Les rapports par mois et par catégorie vous montrent en plus comment vos dépenses évoluent.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Budgets par catégorie dans Spendler" width="280" loading="lazy"><figcaption>Les budgets par catégorie fonctionnent comme des enveloppes numériques.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Budgets par catégorie dans Spendler" width="280" loading="lazy"><figcaption>Les budgets par catégorie fonctionnent comme des enveloppes numériques.</figcaption></figure>
 
 Beaucoup combinent les deux : des espèces pour les catégories où ils dépensent trop (courses, sorties), et des enveloppes numériques pour le reste.
 

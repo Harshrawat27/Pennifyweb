@@ -74,7 +74,7 @@ Erhöhe deine Sparrate jeden Monat um 1 % deines Nettoeinkommens. Nach einem Jah
 
 Leg in Spendler für deine Challenge ein Sparziel mit Zielbetrag an und trag regelmäßig ein, was du gespart hast. Mit Kategoriebudgets und Berichten nach Woche, Monat und Jahr siehst du, wo das Geld für die Challenge herkommt.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele mit Fortschrittsbalken" width="280" loading="lazy"><figcaption>Deine Challenge als Sparziel mit Fortschritt.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele mit Fortschrittsbalken" width="280" loading="lazy"><figcaption>Deine Challenge als Sparziel mit Fortschritt.</figcaption></figure>
 
 ## Fazit
 

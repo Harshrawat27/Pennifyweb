@@ -74,7 +74,7 @@ coverAlt: 給料袋から先にお金を取り分けて貯金箱に入れてい�
 
 Spendlerでは、貯金の目標額を設定して、どれだけ貯まったかをひと目で確認できます。毎月の予算と費目ごとの予算も設定できるので、先取りした残りのお金で今月あといくら使えるかがすぐにわかります。支出は入力、音声、レシート読み取りで数秒で記録できます。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの予算と貯金目標の画面" width="280" loading="lazy"><figcaption>予算と貯金目標をひとつの画面で確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの予算と貯金目標の画面" width="280" loading="lazy"><figcaption>予算と貯金目標をひとつの画面で確認できます。</figcaption></figure>
 
 ## まとめ
 

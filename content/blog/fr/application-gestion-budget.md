@@ -75,7 +75,7 @@ Spendler est une application de budget pour iPhone qui fonctionne **sans connexi
 - **Pour qui :** ceux qui ne veulent pas partager leurs accès bancaires, qui paient souvent en espèces, ou qui veulent dépenser plus consciemment
 - **À noter :** uniquement sur iPhone, et la saisie est manuelle
 
-<figure class="app-shot"><img src="/home-page.webp" alt="Écran d'accueil de Spendler avec le solde, les dépenses du mois et les dernières opérations" width="280" loading="lazy"><figcaption>L'écran d'accueil montre les dépenses du mois et le budget restant.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/home-page.webp" alt="Écran d'accueil de Spendler avec le solde, les dépenses du mois et les dernières opérations" width="280" loading="lazy"><figcaption>L'écran d'accueil montre les dépenses du mois et le budget restant.</figcaption></figure>
 
 ## Tableau comparatif
 

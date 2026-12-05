@@ -87,7 +87,7 @@ Le budget de Noël le plus simple est celui qu'on a préparé toute l'année. Di
 
 Dans Spendler, vous pouvez définir un budget par catégorie (cadeaux, repas, déplacements) et noter chaque achat en quelques secondes. Vous pouvez aussi créer un objectif d'épargne « Noël 2027 », y ajouter un petit montant chaque mois et suivre sa progression. En décembre prochain, vous saurez exactement de combien vous disposez.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Budgets par catégorie et objectifs d'épargne dans Spendler" width="280" loading="lazy"><figcaption>Un budget par catégorie pour les fêtes, et un objectif d'épargne pour l'an prochain.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Budgets par catégorie et objectifs d'épargne dans Spendler" width="280" loading="lazy"><figcaption>Un budget par catégorie pour les fêtes, et un objectif d'épargne pour l'an prochain.</figcaption></figure>
 
 ## Conclusion
 

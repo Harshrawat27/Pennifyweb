@@ -81,7 +81,7 @@ coverAlt: 給与明細と電卓、家計簿ノートが並んでいる
 
 Spendlerなら、支出を数秒で記録でき、費目ごとの予算で使いすぎを防げます。月ごとのレポートで、自分の生活費の内訳がひと目でわかります。
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendlerの費目別レポート" width="280" loading="lazy"><figcaption>月ごとの支出の内訳がひと目でわかります。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/report.webp" alt="Spendlerの費目別レポート" width="280" loading="lazy"><figcaption>月ごとの支出の内訳がひと目でわかります。</figcaption></figure>
 
 ## まとめ
 

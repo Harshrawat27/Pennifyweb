@@ -80,7 +80,7 @@ Passiert. Trag den Kauf ein, überleg kurz, warum, und mach am nächsten Tag wei
 
 Mit Spendler trägst du jede Ausgabe in Sekunden ein, per Tippen, Sprache oder Kassenbon-Scan. Setz Kategoriebudgets für die erlaubten Bereiche wie Lebensmittel. Am Ende vergleichst du in den Berichten den Monat mit dem Vormonat und siehst genau, wie viel du gespart hast.
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Spendler Ausgabenliste für den Monat" width="280" loading="lazy"><figcaption>Alle Ausgaben des Monats, Tag für Tag.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/monthly-transactions.webp" alt="Spendler Ausgabenliste für den Monat" width="280" loading="lazy"><figcaption>Alle Ausgaben des Monats, Tag für Tag.</figcaption></figure>
 
 ## Fazit
 

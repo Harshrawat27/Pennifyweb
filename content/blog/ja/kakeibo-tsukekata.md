@@ -97,7 +97,7 @@ coverAlt: ノートの家計簿とペン、レシート、電卓が置かれた�
 
 SpendlerはiPhone向けの家計簿アプリです。文字入力、音声入力、レシート撮影のどれでも数秒で支出を記録でき、カテゴリはAIが自動で提案します。月の予算とカテゴリ別予算を設定すれば、ホーム画面で今月の残りがひと目でわかります。銀行連携は不要なので、現金払いもキャッシュレスも同じように記録できます。
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Spendlerの取引一覧。日付ごとに支出が並んでいる" width="280" loading="lazy"><figcaption>その月の支出を日付ごとに一覧で確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/monthly-transactions.webp" alt="Spendlerの取引一覧。日付ごとに支出が並んでいる" width="280" loading="lazy"><figcaption>その月の支出を日付ごとに一覧で確認できます。</figcaption></figure>
 
 ## まとめ
 

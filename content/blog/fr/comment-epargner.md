@@ -80,7 +80,7 @@ Vous trouverez d'autres idées dans [25 astuces pour économiser de l'argent](/f
 
 Spendler vous aide à voir où va votre argent et à suivre vos objectifs. Notez vos dépenses en quelques secondes, consultez les rapports par catégorie pour repérer ce que vous pouvez réduire, et créez des objectifs d'épargne avec un montant cible. À chaque versement, la barre de progression avance, et c'est souvent ce qui donne envie de continuer.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Objectifs d'épargne dans Spendler avec montant cible et progression" width="280" loading="lazy"><figcaption>Des objectifs d'épargne avec leur progression.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Objectifs d'épargne dans Spendler avec montant cible et progression" width="280" loading="lazy"><figcaption>Des objectifs d'épargne avec leur progression.</figcaption></figure>
 
 ## Conclusion
 

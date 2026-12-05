@@ -50,7 +50,7 @@ Spendler ist ein Haushaltsbuch für das iPhone, das bewusst **ohne Bankverbindun
 - **Gut für:** alle, die keine Bankdaten teilen wollen, viel bar bezahlen oder bewusster mit Geld umgehen möchten
 - **Beachte:** Nur für iPhone, und du musst Ausgaben selbst eintragen.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendler Übersicht der wiederkehrenden Zahlungen mit Verlängerungsdatum" width="280" loading="lazy"><figcaption>Abos und Verträge im Blick – ohne Kontozugriff.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/track-subscriptions.webp" alt="Spendler Übersicht der wiederkehrenden Zahlungen mit Verlängerungsdatum" width="280" loading="lazy"><figcaption>Abos und Verträge im Blick – ohne Kontozugriff.</figcaption></figure>
 
 ### 5. Excel oder Google Tabellen
 

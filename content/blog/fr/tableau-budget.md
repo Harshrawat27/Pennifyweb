@@ -58,7 +58,7 @@ Un tableau Excel est un excellent point de départ, mais il a un défaut majeur 
 
 Spendler reprend le principe de ce tableau (budget par catégorie, réel, reste), mais sur iPhone. Vous notez une dépense en quelques secondes juste après avoir payé : par saisie, à la voix ou en photographiant le ticket. La catégorie est proposée automatiquement, et aucune connexion bancaire n'est nécessaire. Pour comparer les options, consultez notre guide [Application de gestion de budget : comment choisir](/fr/blog/application-gestion-budget).
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Liste des dépenses du mois dans Spendler, classées par jour" width="280" loading="lazy"><figcaption>Toutes les dépenses du mois, y compris en espèces.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/monthly-transactions.webp" alt="Liste des dépenses du mois dans Spendler, classées par jour" width="280" loading="lazy"><figcaption>Toutes les dépenses du mois, y compris en espèces.</figcaption></figure>
 
 ## Questions fréquentes
 

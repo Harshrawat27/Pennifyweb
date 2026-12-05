@@ -61,7 +61,7 @@ coverAlt: 少しずつ高くなっていくコインの積み重ね
 
 Spendlerで目標額100万円の貯金目標を作り、貯めた分を追加していけば、あといくらかがひと目で分かります。月と費目ごとの予算で、毎月の貯金額を確保しやすくなります。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの貯金目標の進み具合" width="280" loading="lazy"><figcaption>100万円までの進み具合をひと目で。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの貯金目標の進み具合" width="280" loading="lazy"><figcaption>100万円までの進み具合をひと目で。</figcaption></figure>
 
 ## まとめ
 

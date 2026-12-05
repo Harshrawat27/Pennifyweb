@@ -71,7 +71,7 @@ Microsoft Excel、Googleスプレッドシート、Apple Numbersで使えます�
 
 Spendlerは、このテンプレートと同じ「予算と実績」の考え方を、iPhoneでそのまま使える家計簿アプリです。支出は文字・音声・レシート撮影で数秒で記録でき、カテゴリは自動で提案されます。予算の残りはホーム画面で、項目ごとの支出はレポート画面で確認できます。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerのカテゴリ別予算と貯金目標の画面" width="280" loading="lazy"><figcaption>カテゴリごとの予算と実績をスマホで確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerのカテゴリ別予算と貯金目標の画面" width="280" loading="lazy"><figcaption>カテゴリごとの予算と実績をスマホで確認できます。</figcaption></figure>
 
 ## よくある質問
 

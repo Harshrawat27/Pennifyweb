@@ -85,7 +85,7 @@ coverAlt: 電卓と請求書、スマートフォンが並んだ机の上
 
 Spendlerのサブスク管理画面では、毎月・毎年の定期的な支払いをまとめて登録でき、月あたりの合計額がひと目でわかります。支払日の前日には通知でお知らせするので、解約し忘れも防げます。
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendlerのサブスク一覧と月あたりの合計額" width="280" loading="lazy"><figcaption>定期的な支払いを一覧で管理できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/track-subscriptions.webp" alt="Spendlerのサブスク一覧と月あたりの合計額" width="280" loading="lazy"><figcaption>定期的な支払いを一覧で管理できます。</figcaption></figure>
 
 ## まとめ
 

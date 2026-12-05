@@ -90,7 +90,7 @@ Si vous avez dû puiser dedans, c'est qu'elle a joué son rôle. Reconstituez-la
 
 Dans Spendler, vous pouvez créer un objectif d'épargne « Épargne de précaution » avec votre montant cible, et enregistrer chaque versement. Une barre de progression vous montre où vous en êtes, ce qui aide vraiment à tenir dans la durée. Et comme Spendler analyse vos dépenses par catégorie, vous connaissez précisément vos dépenses mensuelles, c'est-à-dire la base de calcul de votre épargne de précaution.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Objectifs d'épargne dans Spendler avec barre de progression" width="280" loading="lazy"><figcaption>Un objectif d'épargne avec sa progression.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Objectifs d'épargne dans Spendler avec barre de progression" width="280" loading="lazy"><figcaption>Un objectif d'épargne avec sa progression.</figcaption></figure>
 
 ## Conclusion
 

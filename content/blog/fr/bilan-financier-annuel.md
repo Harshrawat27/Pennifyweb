@@ -84,7 +84,7 @@ Un bilan annuel est beaucoup plus simple quand on a suivi ses dépenses toute l'
 
 Dans Spendler, le rapport annuel montre vos dépenses de l'année par catégorie, et vous pouvez comparer mois par mois. Les objectifs d'épargne affichent votre progression, et vos abonnements sont regroupés avec leur total mensuel. Votre bilan de l'an prochain sera prêt en quelques minutes.
 
-<figure class="app-shot"><img src="/report.webp" alt="Rapport annuel Spendler par catégorie" width="280" loading="lazy"><figcaption>Vos dépenses de l'année, par catégorie.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/report.webp" alt="Rapport annuel Spendler par catégorie" width="280" loading="lazy"><figcaption>Vos dépenses de l'année, par catégorie.</figcaption></figure>
 
 ## En résumé
 

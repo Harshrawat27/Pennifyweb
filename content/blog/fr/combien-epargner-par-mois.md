@@ -69,7 +69,7 @@ Le Livret A et le LDDS sont des supports simples, disponibles à tout moment, po
 
 Dans Spendler, vous créez des objectifs d'épargne avec un montant cible et vous voyez votre progression. Les budgets mensuels et par catégorie montrent la marge qu'il vous reste, et les rapports révèlent où vous pourriez économiser davantage. Plus d'idées dans notre article [comment épargner](/fr/blog/comment-epargner).
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Objectifs d'épargne et budgets dans Spendler" width="280" loading="lazy"><figcaption>Objectifs d'épargne et budgets côte à côte.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Objectifs d'épargne et budgets dans Spendler" width="280" loading="lazy"><figcaption>Objectifs d'épargne et budgets côte à côte.</figcaption></figure>
 
 ## La réponse courte
 

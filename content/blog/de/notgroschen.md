@@ -93,7 +93,7 @@ Wenn du teure Schulden hast (Dispo, Kreditkarte), ist eine kleine Reserve von et
 
 In Spendler kannst du ein Sparziel „Notgroschen“ mit deinem Zielbetrag anlegen und jede Einzahlung erfassen. Ein Fortschrittsbalken zeigt dir, wie weit du schon bist – das motiviert erstaunlich gut, dranzubleiben. Weil Spendler deine Ausgaben nach Kategorien auswertet, siehst du außerdem, wie hoch deine tatsächlichen Monatsausgaben sind – also die Basis für deine Notgroschen-Rechnung.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele mit Fortschrittsbalken" width="280" loading="lazy"><figcaption>Ein Sparziel für den Notgroschen, mit Fortschritt auf einen Blick.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele mit Fortschrittsbalken" width="280" loading="lazy"><figcaption>Ein Sparziel für den Notgroschen, mit Fortschritt auf einen Blick.</figcaption></figure>
 
 ## Fazit
 

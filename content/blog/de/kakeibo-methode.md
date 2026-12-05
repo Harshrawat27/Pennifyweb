@@ -65,7 +65,7 @@ Klassisch wird Kakeibo von Hand geführt, und das Schreiben ist Teil der Methode
 
 Eine Alternative: Ausgaben unterwegs in einer App erfassen und die Reflexion am Monatsende in einem Notizbuch machen. In Spendler kannst du dir die vier Kakeibo-Kategorien selbst anlegen, jede Ausgabe in Sekunden eintragen und am Monatsende im Bericht sehen, wie sich dein Geld verteilt hat.
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendler Bericht mit Ausgaben nach Kategorie" width="280" loading="lazy"><figcaption>Der Monatsbericht hilft bei der Kakeibo-Reflexion.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/report.webp" alt="Spendler Bericht mit Ausgaben nach Kategorie" width="280" loading="lazy"><figcaption>Der Monatsbericht hilft bei der Kakeibo-Reflexion.</figcaption></figure>
 
 Den Vergleich der Methoden findest du in [Haushaltsbuch: Excel oder App?](/de/blog/haushaltsbuch-excel-oder-app).
 

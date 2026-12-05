@@ -73,7 +73,7 @@ Le reste (loisirs personnels, vêtements, cadeaux pour l'autre) relève du budge
 
 Pour qu'un budget à deux fonctionne, il faut savoir où va l'argent. Dans Spendler, vous saisissez les dépenses en quelques secondes, créez un budget mensuel et des catégories communes, et suivez vos objectifs d'épargne. La fonction « personnes » vous permet aussi de noter qui a avancé quoi, pratique avec des comptes séparés.
 
-<figure class="app-shot"><img src="/report.webp" alt="Rapport Spendler des dépenses communes par catégorie" width="280" loading="lazy"><figcaption>Les dépenses communes par catégorie, mois après mois.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/report.webp" alt="Rapport Spendler des dépenses communes par catégorie" width="280" loading="lazy"><figcaption>Les dépenses communes par catégorie, mois après mois.</figcaption></figure>
 
 ## En résumé
 

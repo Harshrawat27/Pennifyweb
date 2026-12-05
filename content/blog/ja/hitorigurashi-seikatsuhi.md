@@ -79,7 +79,7 @@ coverAlt: ワンルームの部屋で家計簿をつける人のイラスト
 
 Spendlerなら、支出を数秒で記録するだけで、項目ごとの合計が自動でまとまります。レポート画面では週・月・年ごとの支出をグラフで確認でき、前の月との比較も簡単です。家賃や通信費などの固定費は定期的な支払いとして登録しておけば、毎月の固定費の合計もすぐにわかります。
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendlerのレポート画面。項目ごとの支出がドーナツグラフで表示されている" width="280" loading="lazy"><figcaption>項目ごとの支出がグラフで自動的にまとまります。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/report.webp" alt="Spendlerのレポート画面。項目ごとの支出がドーナツグラフで表示されている" width="280" loading="lazy"><figcaption>項目ごとの支出がグラフで自動的にまとまります。</figcaption></figure>
 
 ## まとめ
 

@@ -83,7 +83,7 @@ Spendlerには、住居費・食費・交通費などの大きなカテゴリと
 
 支出を入力するとカテゴリが自動で提案され、「キーワードを含む支出は必ずこのカテゴリ」というルールも設定できます。月末にはレポート画面で、カテゴリごとの支出を確認できます。
 
-<figure class="app-shot"><img src="/40-categories-for-you.webp" alt="Spendlerのカテゴリ選択画面。40以上のカテゴリが表示されている" width="280" loading="lazy"><figcaption>40以上のカテゴリが最初から用意されています。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/40-categories-for-you.webp" alt="Spendlerのカテゴリ選択画面。40以上のカテゴリが表示されている" width="280" loading="lazy"><figcaption>40以上のカテゴリが最初から用意されています。</figcaption></figure>
 
 ## まとめ
 

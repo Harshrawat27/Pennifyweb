@@ -74,7 +74,7 @@ coverAlt: 支出のグラフが表示されたスマホと財布
 
 SpendlerはiPhone向けの支出管理アプリで、銀行連携は不要です。入力・音声・レシート読み取りで記録でき、費目も提案されます。月と費目ごとの予算、週・月・年のレポート、貯金目標、サブスクの月合計と前日通知、貸し借りの記録、25以上の通貨に対応しています。
 
-<figure class="app-shot"><img src="/home-page.webp" alt="Spendlerのホーム画面" width="280" loading="lazy"><figcaption>今月の支出と予算をひと目で確認。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/home-page.webp" alt="Spendlerのホーム画面" width="280" loading="lazy"><figcaption>今月の支出と予算をひと目で確認。</figcaption></figure>
 
 ## まとめ
 

@@ -74,7 +74,7 @@ coverAlt: カレンダーに丸がついた日と、閉じた財布
 
 Spendlerで毎日の支出を記録すれば、支出がゼロの日がひと目で分かります。週・月・年のレポートで、ノーマネーデーを始める前と後の支出を比べられ、浮いたお金は貯金目標に追加できます。
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Spendlerの日ごとの支出一覧" width="280" loading="lazy"><figcaption>日ごとの支出で、お金を使わなかった日が分かります。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/monthly-transactions.webp" alt="Spendlerの日ごとの支出一覧" width="280" loading="lazy"><figcaption>日ごとの支出で、お金を使わなかった日が分かります。</figcaption></figure>
 
 ## まとめ
 

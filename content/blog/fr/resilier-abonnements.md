@@ -56,7 +56,7 @@ Une astuce efficace : alterner les plateformes de streaming. Un mois l'une, un m
 
 Spendler a une liste dédiée aux abonnements. Vous ajoutez chaque abonnement une seule fois, avec son montant et sa fréquence (mensuelle ou annuelle), et Spendler affiche le coût mensuel total. La veille de chaque prélèvement, vous recevez un rappel : juste le temps de résilier si besoin.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Liste des abonnements dans Spendler avec le coût mensuel total" width="280" loading="lazy"><figcaption>Tous vos abonnements et leur coût mensuel, en un coup d'œil.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/track-subscriptions.webp" alt="Liste des abonnements dans Spendler avec le coût mensuel total" width="280" loading="lazy"><figcaption>Tous vos abonnements et leur coût mensuel, en un coup d'œil.</figcaption></figure>
 
 ## Combien pouvez-vous économiser ?
 

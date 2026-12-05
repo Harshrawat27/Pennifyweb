@@ -70,7 +70,7 @@ Ce n'est pas grave. Vérifiez si vous pouvez retourner l'article, notez la dépe
 
 Dans Spendler, vous notez chaque dépense en quelques secondes, en tapant, à la voix ou en scannant le ticket, avec une note si vous voulez. Créez une catégorie « Achats impulsifs » avec un budget dédié : les rapports montrent combien vous y consacrez chaque mois et si ça diminue.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Budgets par catégorie dans Spendler" width="280" loading="lazy"><figcaption>Un budget fixe pour les envies du moment.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Budgets par catégorie dans Spendler" width="280" loading="lazy"><figcaption>Un budget fixe pour les envies du moment.</figcaption></figure>
 
 ## En résumé
 

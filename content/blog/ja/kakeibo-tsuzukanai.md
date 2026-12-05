@@ -81,7 +81,7 @@ Spendlerは「続けられること」を一番に考えて作られた家計簿
 - 予算の残りがひと目でわかる
 - 週・月・年ごとのレポートで振り返りも簡単
 
-<figure class="app-shot"><img src="/home-page.webp" alt="Spendlerのホーム画面と今月の支出" width="280" loading="lazy"><figcaption>今月の支出と予算の残りがすぐにわかります。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/home-page.webp" alt="Spendlerのホーム画面と今月の支出" width="280" loading="lazy"><figcaption>今月の支出と予算の残りがすぐにわかります。</figcaption></figure>
 
 ## まとめ
 

@@ -71,7 +71,7 @@ Si vous aimez l'approche réfléchie du carnet papier, la [méthode Kakebo](/fr/
 
 Spendler fonctionne comme un carnet de comptes sur iPhone, sans connexion bancaire. Vous notez une dépense en quelques secondes, en tapant, à la voix ou en scannant un ticket, et Spendler propose la catégorie. Les totaux et les rapports par semaine, mois et année se font tout seuls.
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Liste des dépenses du mois dans Spendler" width="280" loading="lazy"><figcaption>Toutes vos dépenses du mois, jour après jour.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/monthly-transactions.webp" alt="Liste des dépenses du mois dans Spendler" width="280" loading="lazy"><figcaption>Toutes vos dépenses du mois, jour après jour.</figcaption></figure>
 
 ## En résumé
 

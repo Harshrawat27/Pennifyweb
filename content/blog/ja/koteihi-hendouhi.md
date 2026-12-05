@@ -68,7 +68,7 @@ coverAlt: 2つに分けられたコインの山と電卓
 
 Spendlerでは、サブスクを登録すると月の合計が分かり、支払いの前日に通知が届きます。変動費は費目ごとに予算を設定し、レポートで週・月・年ごとの推移を確認できます。
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendlerのサブスク一覧と月合計" width="280" loading="lazy"><figcaption>サブスクの月合計をひと目で確認。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/track-subscriptions.webp" alt="Spendlerのサブスク一覧と月合計" width="280" loading="lazy"><figcaption>サブスクの月合計をひと目で確認。</figcaption></figure>
 
 ## まとめ
 

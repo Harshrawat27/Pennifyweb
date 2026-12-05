@@ -15,7 +15,7 @@ Un conseil avant de commencer : n'essayez pas tout en même temps. Choisissez tr
 
 L'astuce la plus efficace n'en est pas vraiment une : c'est de noter toutes vos dépenses pendant un mois. On découvre presque toujours des postes étonnamment élevés : repas sur le pouce, livraisons, abonnements, petits achats en ligne. C'est là que se trouvent vos premières économies.
 
-<figure class="app-shot"><img src="/report.webp" alt="Rapport Spendler des dépenses par catégorie sur un mois" width="280" loading="lazy"><figcaption>Un rapport par catégorie montre où part réellement l'argent.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/report.webp" alt="Rapport Spendler des dépenses par catégorie sur un mois" width="280" loading="lazy"><figcaption>Un rapport par catégorie montre où part réellement l'argent.</figcaption></figure>
 
 ## Abonnements et contrats (on agit une fois, on économise tous les mois)
 
@@ -71,7 +71,7 @@ Tout dépend de votre situation, mais deux domaines rapportent souvent le plus :
 
 Spendler vous aide sur les deux points essentiels : voir où va votre argent et tenir dans la durée. Notez une dépense en quelques secondes (y compris en espèces), consultez vos rapports par catégorie, fixez des budgets et suivez vos objectifs d'épargne. L'écran des abonnements regroupe tous vos paiements récurrents, et Spendler vous prévient la veille de chaque renouvellement, juste à temps pour résilier.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Écran des abonnements Spendler avec coût mensuel et date de renouvellement" width="280" loading="lazy"><figcaption>Tous vos abonnements, avec un rappel avant chaque renouvellement.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/track-subscriptions.webp" alt="Écran des abonnements Spendler avec coût mensuel et date de renouvellement" width="280" loading="lazy"><figcaption>Tous vos abonnements, avec un rappel avant chaque renouvellement.</figcaption></figure>
 
 ## Conclusion
 

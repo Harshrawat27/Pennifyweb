@@ -68,7 +68,7 @@ Avant de vous lancer, faites votre [bilan financier annuel](/fr/blog/bilan-finan
 
 Dans Spendler, créez un objectif d'épargne pour chaque projet avec son montant cible, ajoutez ce que vous mettez de côté et suivez votre progression. Le budget mensuel et les budgets par catégorie montrent combien vous pouvez consacrer à vos objectifs chaque mois.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Objectifs d'épargne et budgets dans Spendler" width="280" loading="lazy"><figcaption>Vos objectifs d'épargne, à côté de vos budgets.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Objectifs d'épargne et budgets dans Spendler" width="280" loading="lazy"><figcaption>Vos objectifs d'épargne, à côté de vos budgets.</figcaption></figure>
 
 ## En résumé
 

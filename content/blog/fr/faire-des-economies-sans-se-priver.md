@@ -60,7 +60,7 @@ Et l'argent économisé ? Donnez-lui une mission : [épargne de précaution]
 
 Avec Spendler, vous notez une dépense en quelques secondes, en tapant, à la voix ou en scannant un ticket de caisse. Sans connexion bancaire. Les rapports par semaine, mois et année montrent où vous économisez, et les objectifs d'épargne donnent un but à l'argent mis de côté.
 
-<figure class="app-shot"><img src="/report.webp" alt="Rapport Spendler des dépenses par catégorie" width="280" loading="lazy"><figcaption>Voyez dans quelles catégories vos économies se font.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/report.webp" alt="Rapport Spendler des dépenses par catégorie" width="280" loading="lazy"><figcaption>Voyez dans quelles catégories vos économies se font.</figcaption></figure>
 
 ## En résumé
 

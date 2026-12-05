@@ -71,7 +71,7 @@ coverAlt: スマホのショッピングカート画面の前でためらう手
 
 Spendlerでは、支出を入力・音声・レシート読み取りで数秒で記録でき、メモも残せます。「衝動買い」などの費目を作って予算を設定すれば、毎月いくら使っているか、減ってきているかがレポートで分かります。
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendlerの費目別レポート" width="280" loading="lazy"><figcaption>費目ごとの支出をレポートで確認。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/report.webp" alt="Spendlerの費目別レポート" width="280" loading="lazy"><figcaption>費目ごとの支出をレポートで確認。</figcaption></figure>
 
 ## まとめ
 

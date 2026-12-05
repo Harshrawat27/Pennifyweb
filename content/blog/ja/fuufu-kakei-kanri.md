@@ -79,7 +79,7 @@ coverAlt: テーブルで夫婦が一緒に家計のノートを見ている様�
 
 二人の支出を把握するには、まず記録することが大切です。Spendlerなら支出を数秒で記録でき、費目ごとの予算や月の予算で使いすぎを防げます。レポートでは月ごと・費目ごとの支出を確認できるので、月に一度の話し合いにもぴったりです。立て替えたお金の貸し借りを記録する機能もあります。
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendlerの費目別レポート" width="280" loading="lazy"><figcaption>費目ごとの支出を月ごとに確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/report.webp" alt="Spendlerの費目別レポート" width="280" loading="lazy"><figcaption>費目ごとの支出を月ごとに確認できます。</figcaption></figure>
 
 家計簿の基本は[家計簿のつけ方](/ja/blog/kakeibo-tsukekata)で、アプリ選びは[家計簿アプリおすすめ](/ja/blog/kakeibo-app-osusume)で詳しく紹介しています。
 

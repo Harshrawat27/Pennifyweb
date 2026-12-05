@@ -58,7 +58,7 @@ Spendlerは、銀行連携を使わずに、手入力をとにかく速くする
 - 25以上の通貨に対応
 - 銀行のログイン情報は不要、データを販売することもありません
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Spendlerの月ごとの支出一覧" width="280" loading="lazy"><figcaption>記録した支出が日ごとにまとまって表示されます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/monthly-transactions.webp" alt="Spendlerの月ごとの支出一覧" width="280" loading="lazy"><figcaption>記録した支出が日ごとにまとまって表示されます。</figcaption></figure>
 
 他のアプリとの比較は[家計簿アプリおすすめ](/ja/blog/kakeibo-app-osusume)でも紹介しています。
 

@@ -49,7 +49,7 @@ Spendler ist komplett auf schnelle manuelle Eingabe ausgelegt. Eine Ausgabe trä
 - Über 25 Währungen, praktisch für Reisen
 - Keine Bankverbindung, kein Verkauf deiner Daten
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Spendler Monatsübersicht aller Buchungen" width="280" loading="lazy"><figcaption>Alle Ausgaben des Monats, nach Tagen gruppiert.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/monthly-transactions.webp" alt="Spendler Monatsübersicht aller Buchungen" width="280" loading="lazy"><figcaption>Alle Ausgaben des Monats, nach Tagen gruppiert.</figcaption></figure>
 
 Wenn du dir unsicher bist, welche App zu dir passt, lies auch unseren Vergleich der [Finanzguru-Alternativen](/de/blog/finanzguru-alternativen).
 

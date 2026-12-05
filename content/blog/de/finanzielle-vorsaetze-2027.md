@@ -60,7 +60,7 @@ Bevor du loslegst, hilft es, deine [Finanzen zu ordnen](/de/blog/finanzen-ordnen
 
 Leg in Spendler für jeden Vorsatz ein Sparziel mit Zielbetrag an und trag ein, was du sparst. Monats- und Kategoriebudgets zeigen dir, wie viel du jeden Monat für deine Ziele übrig hast, und in den Berichten nach Woche, Monat und Jahr siehst du, wie sich dein Verhalten über das Jahr verändert.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele und Budgets" width="280" loading="lazy"><figcaption>Deine Vorsätze als Sparziele, direkt neben deinen Budgets.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Sparziele und Budgets" width="280" loading="lazy"><figcaption>Deine Vorsätze als Sparziele, direkt neben deinen Budgets.</figcaption></figure>
 
 ## Fazit
 

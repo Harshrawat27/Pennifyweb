@@ -80,7 +80,7 @@ coverAlt: 鏡餅とお年玉袋、電卓が並んでいる
 
 Spendlerでは、費目ごとに予算を設定できます。「帰省」「お年玉」「イベント」など年末年始用の費目を作れば、それぞれあといくら使えるかがすぐにわかります。支出は入力、音声、レシート読み取りで数秒で記録でき、忙しい年末でも負担になりません。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの費目ごとの予算" width="280" loading="lazy"><figcaption>年末年始用の費目を作って予算を管理できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの費目ごとの予算" width="280" loading="lazy"><figcaption>年末年始用の費目を作って予算を管理できます。</figcaption></figure>
 
 ## 来年のために：毎月少しずつ積み立てる
 

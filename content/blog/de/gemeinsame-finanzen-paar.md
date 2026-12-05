@@ -73,7 +73,7 @@ Was nicht dazugehört, entscheidet jeder selbst: Hobbys, Kleidung, Geschenke fü
 
 Damit das gemeinsame Budget funktioniert, müsst ihr wissen, wohin das Geld fließt. In Spendler könnt ihr Ausgaben schnell erfassen, ein gemeinsames Monatsbudget und Kategorien anlegen und gemeinsame Sparziele verfolgen. Mit der Personen-Funktion behaltet ihr auch im Blick, wer wem noch etwas schuldet, praktisch beim Getrennt-Modell.
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendler Bericht der gemeinsamen Ausgaben nach Kategorie" width="280" loading="lazy"><figcaption>Gemeinsame Ausgaben nach Kategorie, Monat für Monat.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/report.webp" alt="Spendler Bericht der gemeinsamen Ausgaben nach Kategorie" width="280" loading="lazy"><figcaption>Gemeinsame Ausgaben nach Kategorie, Monat für Monat.</figcaption></figure>
 
 ## Fazit
 

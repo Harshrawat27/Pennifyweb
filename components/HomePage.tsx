@@ -66,6 +66,17 @@ function AppImg({
   );
 }
 
+// ─── Localised app screenshots (public/app/<lang>/) ──────────────────────────
+const LOCALISED_SHOTS: Partial<Record<HomeLang, string[]>> = {
+  de: ['report', 'plan-budgets-for-category-and-for-goals', '40-categories-for-you', 'track-subscriptions', 'monthly-transactions'],
+  fr: ['home-page', 'report', 'plan-budgets-for-category-and-for-goals', '40-categories-for-you', 'track-subscriptions', 'monthly-transactions'],
+  ja: ['home-page', 'report', 'plan-budgets-for-category-and-for-goals', '40-categories-for-you', 'track-subscriptions', 'monthly-transactions'],
+};
+function shot(lang: HomeLang, src: string) {
+  const name = src.replace(/^\//, '').replace(/\.webp$/, '');
+  return LOCALISED_SHOTS[lang]?.includes(name) ? `/app/${lang}/${name}.webp` : src;
+}
+
 // ─── Features Tabs ────────────────────────────────────────────────────────────
 const FEATURE_VISUALS = [
   { id: 'dashboard', icon: '🏠', screenshot: '/home-page.webp' },
@@ -76,7 +87,7 @@ const FEATURE_VISUALS = [
   { id: 'rules', icon: '⚡', screenshot: '/smart-rules.webp' },
 ];
 
-function FeaturesTabs({ t }: { t: HomeDict }) {
+function FeaturesTabs({ t, lang }: { t: HomeDict; lang: HomeLang }) {
   const FEATURES = FEATURE_VISUALS.map((v, i) => ({ ...v, ...t.features.items[i] }));
   const [active, setActive] = useState(0);
   const [animKey, setAnimKey] = useState(0);
@@ -163,7 +174,7 @@ function FeaturesTabs({ t }: { t: HomeDict }) {
           animation: 'phoneIn 0.35s cubic-bezier(0.4,0,0.2,1) both',
         }}
       >
-        <AppImg src={f.screenshot} alt={f.alt} width={310} />
+        <AppImg src={shot(lang, f.screenshot)} alt={f.alt} width={310} />
       </div>
     </div>
   );
@@ -589,7 +600,7 @@ export default function HomePage({
           <div className='a-in' style={{ position: 'relative', flexShrink: 0 }}>
             <div className='phone-hero'>
               <AppImg
-                src='/home-page.webp'
+                src={shot(lang, '/home-page.webp')}
                 alt={t.features.items[0].alt}
                 width={320}
               />
@@ -818,7 +829,7 @@ export default function HomePage({
               {t.features.sub}
             </p>
           </div>
-          <FeaturesTabs t={t} />
+          <FeaturesTabs t={t} lang={lang} />
         </div>
       </section>
 
@@ -840,7 +851,7 @@ export default function HomePage({
         >
           <div className='a-in' style={{ flexShrink: 0 }}>
             <AppImg
-              src='/monthly-transactions.webp'
+              src={shot(lang, '/monthly-transactions.webp')}
               alt={t.monthly.imageAlt}
               width={320}
             />

@@ -100,7 +100,7 @@ Avec des enfants plus grands, ce moment peut aussi être l'occasion de leur appr
 
 Spendler aide à garder une vue claire des finances du foyer. Vous pouvez suivre plusieurs comptes (compte commun, comptes personnels, espèces), fixer un budget mensuel et des budgets par catégorie, enregistrer les charges récurrentes avec un rappel avant chaque échéance, et créer des objectifs d'épargne pour la rentrée, les vacances ou Noël. Les rapports par semaine, mois ou année montrent où part l'argent de la famille.
 
-<figure class="app-shot"><img src="/report.webp" alt="Rapport Spendler des dépenses du mois par catégorie" width="280" loading="lazy"><figcaption>Les dépenses du foyer par catégorie, mois par mois.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/report.webp" alt="Rapport Spendler des dépenses du mois par catégorie" width="280" loading="lazy"><figcaption>Les dépenses du foyer par catégorie, mois par mois.</figcaption></figure>
 
 ## Conclusion
 

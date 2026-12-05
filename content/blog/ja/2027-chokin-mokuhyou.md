@@ -66,7 +66,7 @@ coverAlt: 新しいカレンダーとノート、ペンが置かれた机
 
 Spendlerでは、目的ごとに貯金目標を作り、目標額までの進み具合を確認できます。月と費目ごとの予算がすぐ横にあるので、今月どれくらい貯金に回せるかも分かります。週・月・年のレポートで、1年の変化も振り返れます。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの複数の貯金目標" width="280" loading="lazy"><figcaption>目的ごとの貯金目標を、予算と一緒に管理。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの複数の貯金目標" width="280" loading="lazy"><figcaption>目的ごとの貯金目標を、予算と一緒に管理。</figcaption></figure>
 
 ## まとめ
 

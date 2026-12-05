@@ -85,7 +85,7 @@ Même 20 ou 30 € par mois, c'est un début. Une petite réserve évite le stre
 
 Avec Spendler, vous fixez un budget mensuel et des budgets par catégorie, puis vous notez vos dépenses en quelques secondes, en tapant, à la voix ou en scannant un ticket. Vous savez toujours combien il vous reste. Vous pouvez aussi suivre l'argent prêté ou emprunté entre colocataires, et créer un objectif d'épargne pour un projet.
 
-<figure class="app-shot"><img src="/home-page.webp" alt="Accueil Spendler avec le budget du mois" width="280" loading="lazy"><figcaption>Ce qu'il vous reste à dépenser ce mois-ci.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/home-page.webp" alt="Accueil Spendler avec le budget du mois" width="280" loading="lazy"><figcaption>Ce qu'il vous reste à dépenser ce mois-ci.</figcaption></figure>
 
 ## En résumé
 

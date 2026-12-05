@@ -69,7 +69,7 @@ Le minimalisme ne doit pas devenir une source de culpabilité. Se faire plaisir 
 
 Spendler est volontairement simple : vous notez vos dépenses en quelques secondes, sans connexion bancaire, et les rapports par catégorie montrent où va réellement votre argent. Vos abonnements sont regroupés avec leur total mensuel, et les objectifs d'épargne donnent un but à ce que vous ne dépensez plus.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Abonnements et total mensuel dans Spendler" width="280" loading="lazy"><figcaption>Tous vos abonnements et leur total mensuel.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/track-subscriptions.webp" alt="Abonnements et total mensuel dans Spendler" width="280" loading="lazy"><figcaption>Tous vos abonnements et leur total mensuel.</figcaption></figure>
 
 ## En résumé
 

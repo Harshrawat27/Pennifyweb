@@ -108,7 +108,7 @@ Manche Ausgaben sind weder monatlich fix noch alltäglich variabel: Autoreparatu
 
 In Spendler erfasst du wiederkehrende Zahlungen wie Miete, Versicherungen und Abos einmal mit Betrag, Rhythmus und Fälligkeitsdatum. Die App zeigt dir die monatliche Summe aller wiederkehrenden Kosten und erinnert dich vor jeder Verlängerung. Variable Ausgaben erfasst du in Sekunden, und die Auswertung nach Kategorien zeigt dir, wo dein Spielraum hingeht.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendler Übersicht wiederkehrender Zahlungen mit monatlicher Summe" width="280" loading="lazy"><figcaption>Wiederkehrende Zahlungen mit monatlicher Gesamtsumme.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/track-subscriptions.webp" alt="Spendler Übersicht wiederkehrender Zahlungen mit monatlicher Summe" width="280" loading="lazy"><figcaption>Wiederkehrende Zahlungen mit monatlicher Gesamtsumme.</figcaption></figure>
 
 ## Fazit
 

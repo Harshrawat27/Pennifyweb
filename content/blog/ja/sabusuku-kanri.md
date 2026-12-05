@@ -51,7 +51,7 @@ coverAlt: スマートフォンにサブスクの一覧とカレンダーが表�
 
 Spendlerには、サブスク専用の管理画面があります。サブスクを金額と支払いサイクル（毎月・毎年）で一度登録すれば、月あたりの合計額が自動で表示されます。支払日の前日には通知が届くので、「気づいたら更新されていた」を防げます。
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendlerのサブスク管理画面" width="280" loading="lazy"><figcaption>サブスクを一覧で確認し、月の合計額もひと目でわかります。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/track-subscriptions.webp" alt="Spendlerのサブスク管理画面" width="280" loading="lazy"><figcaption>サブスクを一覧で確認し、月の合計額もひと目でわかります。</figcaption></figure>
 
 ## 見直しでどれくらい節約できる？
 

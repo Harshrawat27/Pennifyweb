@@ -58,7 +58,7 @@ coverAlt: 温かい飲み物と手作りのお弁当が並んだテーブル
 
 Spendlerなら、支出を入力・音声・レシート読み取りで素早く記録でき、週・月・年のレポートで先月との違いが分かります。費目ごとの予算で使いすぎを防ぎ、浮いたお金は貯金目標に回せます。
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendlerの月のレポート" width="280" loading="lazy"><figcaption>先月と比べて、節約の効果を確認。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/report.webp" alt="Spendlerの月のレポート" width="280" loading="lazy"><figcaption>先月と比べて、節約の効果を確認。</figcaption></figure>
 
 ## まとめ
 

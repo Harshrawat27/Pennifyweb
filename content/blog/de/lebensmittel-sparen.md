@@ -74,7 +74,7 @@ Deine Zahlen werden anders sein, aber die Richtung stimmt.
 
 Setz in Spendler ein Kategoriebudget für Lebensmittel und trag jeden Einkauf ein, ganz schnell per Kassenbon-Scan. Du siehst jederzeit, wie viel diesen Monat noch übrig ist, und in den Berichten, ob deine Spartipps wirken.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Lebensmittelbudget" width="280" loading="lazy"><figcaption>Dein Lebensmittelbudget und was noch übrig ist.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Lebensmittelbudget" width="280" loading="lazy"><figcaption>Dein Lebensmittelbudget und was noch übrig ist.</figcaption></figure>
 
 ## Fazit
 

@@ -50,7 +50,7 @@ Pour un défi d'un an, un livret réglementé comme le Livret A ou le LDDS est u
 
 Dans Spendler, créez un objectif d'épargne de 1 378 € et ajoutez chaque versement hebdomadaire. Vous voyez votre progression grandir semaine après semaine. Vos budgets par catégorie vous montrent aussi s'il reste de la marge pour verser un peu plus.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Objectif d'épargne dans Spendler avec sa progression" width="280" loading="lazy"><figcaption>Suivez la progression de votre défi dans un objectif d'épargne.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Objectif d'épargne dans Spendler avec sa progression" width="280" loading="lazy"><figcaption>Suivez la progression de votre défi dans un objectif d'épargne.</figcaption></figure>
 
 ## En résumé
 

@@ -73,7 +73,7 @@ coverAlt: 空っぽの貯金箱と、レシートがたくさん入った財布
 
 Spendlerなら、支出を入力、音声、レシート読み取りで数秒で記録できます。費目ごとの予算であといくら使えるかがすぐにわかり、貯金目標を設定すれば、どれだけ貯まったかもひと目で確認できます。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの予算と貯金目標" width="280" loading="lazy"><figcaption>予算と貯金目標を一緒に管理できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの予算と貯金目標" width="280" loading="lazy"><figcaption>予算と貯金目標を一緒に管理できます。</figcaption></figure>
 
 ## まとめ
 

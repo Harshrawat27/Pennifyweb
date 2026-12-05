@@ -69,7 +69,7 @@ coverAlt: 小さな貯金箱と通帳、観葉植物が置かれた机
 
 Spendlerなら、支出を入力・音声・レシート読み取りで素早く記録できます。銀行連携は不要です。月の予算と費目ごとの予算を設定でき、貯金目標を作れば目標額までの進み具合がひと目で分かります。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの予算と貯金目標の画面" width="280" loading="lazy"><figcaption>予算と貯金目標を同じ画面で確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの予算と貯金目標の画面" width="280" loading="lazy"><figcaption>予算と貯金目標を同じ画面で確認できます。</figcaption></figure>
 
 ## まとめ
 

@@ -17,7 +17,7 @@ coverAlt: 買い物かごに入った野菜と、手書きの買い物メモ
 
 多くの人が驚くのは、**コンビニやカフェの少額の支出**の合計です。1回300〜500円でも、毎日なら月に1万円以上になります。
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendlerのレポート画面。食費や外食費などカテゴリ別の支出が表示されている" width="280" loading="lazy"><figcaption>食費と外食費を分けて記録すると、どこで使っているかが見えてきます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/report.webp" alt="Spendlerのレポート画面。食費や外食費などカテゴリ別の支出が表示されている" width="280" loading="lazy"><figcaption>食費と外食費を分けて記録すると、どこで使っているかが見えてきます。</figcaption></figure>
 
 ## 買い物の前にできる節約
 

@@ -74,7 +74,7 @@ Setz dir einen festen Termin, z. B. im Januar, um die Liste erneut durchzugehen.
 
 In Spendler trägst du deine Abos ein und siehst die Monatssumme auf einen Blick. Am Tag vor jeder Abbuchung erinnert dich Spendler, damit du rechtzeitig kündigen kannst. In den Berichten siehst du, wie sich deine Fixkosten über Monate entwickeln.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendler Abo-Übersicht mit Monatssumme" width="280" loading="lazy"><figcaption>Alle Abos und ihre Monatssumme.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/track-subscriptions.webp" alt="Spendler Abo-Übersicht mit Monatssumme" width="280" loading="lazy"><figcaption>Alle Abos und ihre Monatssumme.</figcaption></figure>
 
 ## Fazit
 

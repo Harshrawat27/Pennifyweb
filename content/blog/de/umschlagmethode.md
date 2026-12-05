@@ -66,7 +66,7 @@ Fang mit fünf bis acht Umschlägen an. Zu viele machen das Ganze unübersichtli
 
 Du magst das Prinzip, aber nicht das Bargeld? Dann nutze digitale Umschläge. In Spendler legst du für jede Kategorie ein eigenes Budget an. Jede Ausgabe, die du einträgst, wird vom passenden Budget abgezogen, und du siehst jederzeit, wie viel noch „im Umschlag“ ist. Dazu kommen Berichte nach Monat und Kategorie, die du mit echten Umschlägen nie hättest.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Kategorie-Budgets als digitale Umschläge" width="280" loading="lazy"><figcaption>Kategorie-Budgets funktionieren wie digitale Umschläge.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Kategorie-Budgets als digitale Umschläge" width="280" loading="lazy"><figcaption>Kategorie-Budgets funktionieren wie digitale Umschläge.</figcaption></figure>
 
 Viele kombinieren auch beides: Bargeld für Lebensmittel und Freizeit, wo sie am meisten überziehen, und digitale Budgets für den Rest.
 

@@ -15,7 +15,7 @@ Ein Rat vorweg: Versuch nicht, alle 30 auf einmal umzusetzen. Such dir drei bis 
 
 Der wirksamste Spartipp ist kein Trick, sondern ein Blick auf die Zahlen. Wer einen Monat lang alle Ausgaben notiert, findet fast immer Posten, die überraschend hoch sind – oft Essen unterwegs, Lieferdienste, Abos und spontane Online-Käufe. Wie das am einfachsten geht, erklären wir in [Haushaltsbuch führen](/de/blog/haushaltsbuch-fuehren).
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendler Auswertung der Ausgaben nach Kategorien" width="280" loading="lazy"><figcaption>Eine Auswertung nach Kategorien zeigt, wo das Sparpotenzial liegt.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/report.webp" alt="Spendler Auswertung der Ausgaben nach Kategorien" width="280" loading="lazy"><figcaption>Eine Auswertung nach Kategorien zeigt, wo das Sparpotenzial liegt.</figcaption></figure>
 
 ## Verträge & Fixkosten (einmal erledigt, dauerhaft gespart)
 
@@ -75,7 +75,7 @@ Das hängt stark von deiner Situation ab. Typischerweise bringen zwei Bereiche a
 
 Spendler hilft dir bei den beiden wichtigsten Punkten: zu sehen, wo dein Geld hingeht, und dranzubleiben. Du erfasst Ausgaben in Sekunden (auch Bargeld), siehst Auswertungen nach Kategorien und Monaten, setzt Budgets und verfolgst Sparziele. In der Abo-Übersicht siehst du alle wiederkehrenden Zahlungen auf einen Blick, und Spendler erinnert dich einen Tag vor jeder Verlängerung – genug Zeit, um zu kündigen.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendler Abo-Übersicht mit monatlichen Kosten und Verlängerungsdatum" width="280" loading="lazy"><figcaption>Alle Abos auf einen Blick, mit Erinnerung vor der Verlängerung.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/track-subscriptions.webp" alt="Spendler Abo-Übersicht mit monatlichen Kosten und Verlängerungsdatum" width="280" loading="lazy"><figcaption>Alle Abos auf einen Blick, mit Erinnerung vor der Verlängerung.</figcaption></figure>
 
 ## Fazit
 

@@ -57,7 +57,7 @@ Damit sich nicht wieder neue Abos einschleichen:
 
 In Spendler gibt es eine eigene Abo-Übersicht. Du trägst jedes Abo einmal mit Betrag und Rhythmus (monatlich oder jährlich) ein, und Spendler zeigt dir die monatlichen Gesamtkosten. Einen Tag vor jeder Abbuchung bekommst du eine Erinnerung, genug Zeit, um noch zu kündigen.
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendler Abo-Übersicht mit monatlichen Kosten und nächstem Abbuchungstermin" width="280" loading="lazy"><figcaption>Alle Abos auf einen Blick, mit monatlichen Gesamtkosten.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/track-subscriptions.webp" alt="Spendler Abo-Übersicht mit monatlichen Kosten und nächstem Abbuchungstermin" width="280" loading="lazy"><figcaption>Alle Abos auf einen Blick, mit monatlichen Gesamtkosten.</figcaption></figure>
 
 ## Wie viel kannst du sparen?
 

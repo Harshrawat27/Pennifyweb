@@ -109,7 +109,7 @@ coverAlt: 一人暮らしの部屋で、貯金箱にコインを入れる手
 
 Spendlerは、一人暮らしのお金の管理にちょうどいいシンプルな家計簿アプリです。支出は数秒で記録でき、カテゴリは自動で提案されます。サブスクや家賃などの定期的な支払いを登録すれば、毎月の固定費の合計がひと目でわかり、更新の前日には通知が届きます。
 
-<figure class="app-shot"><img src="/track-subscriptions.webp" alt="Spendlerの定期的な支払いの一覧。サブスクの金額と更新日が表示されている" width="280" loading="lazy"><figcaption>固定費やサブスクの合計と、次の更新日を確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/track-subscriptions.webp" alt="Spendlerの定期的な支払いの一覧。サブスクの金額と更新日が表示されている" width="280" loading="lazy"><figcaption>固定費やサブスクの合計と、次の更新日を確認できます。</figcaption></figure>
 
 ## まとめ
 

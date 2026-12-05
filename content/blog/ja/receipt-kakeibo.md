@@ -69,7 +69,7 @@ coverAlt: 数枚のレシートとスマホ、ペンが置かれたテーブル
 
 Spendlerでは、レシートを撮影するだけで金額などを読み取り、支出として記録できます。費目の候補も提案されるので、確認して保存するだけ。銀行連携は不要で、レシートのない支出は入力や音声で数秒で追加できます。
 
-<figure class="app-shot"><img src="/monthly-transactions.webp" alt="Spendlerの月の支出一覧" width="280" loading="lazy"><figcaption>記録した支出は日ごとに一覧で確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/monthly-transactions.webp" alt="Spendlerの月の支出一覧" width="280" loading="lazy"><figcaption>記録した支出は日ごとに一覧で確認できます。</figcaption></figure>
 
 ## まとめ
 

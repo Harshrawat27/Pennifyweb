@@ -76,7 +76,7 @@ Das Budget zu planen ist der leichte Teil. Schwierig wird es Mitte des Monats. D
 - Regelmäßig prüfen, wie viel in jeder Kategorie übrig ist
 - Bei Überschreitung aus einer anderen Kategorie umschichten, nicht aus dem Sparbetrag
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Monatsbudget und Kategorie-Budgets mit Restbeträgen" width="280" loading="lazy"><figcaption>Monatsbudget und Kategorien mit Restbetrag in Echtzeit.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Monatsbudget und Kategorie-Budgets mit Restbeträgen" width="280" loading="lazy"><figcaption>Monatsbudget und Kategorien mit Restbetrag in Echtzeit.</figcaption></figure>
 
 In Spendler legst du ein Monatsbudget und Budgets für jede Kategorie an. Jede Ausgabe wird sofort abgezogen, und du siehst jederzeit, wie viel noch übrig ist.
 

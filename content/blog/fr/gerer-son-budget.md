@@ -67,7 +67,7 @@ C'est ce rendez-vous régulier qui transforme un budget sur le papier en vérita
 
 Spendler est pensé pour ces cinq habitudes. Vous notez une dépense en quelques secondes (saisie, voix ou photo du ticket), la catégorie est proposée automatiquement, et votre budget du mois s'affiche dès l'écran d'accueil. Vous pouvez fixer des budgets par catégorie, suivre vos objectifs d'épargne et retrouver vos dépenses dans des rapports par semaine, mois ou année. Pas besoin de connecter votre banque, et l'application fonctionne même hors ligne.
 
-<figure class="app-shot"><img src="/home-page.webp" alt="Écran d'accueil Spendler avec les dépenses du mois et le budget restant" width="280" loading="lazy"><figcaption>Votre budget du mois, visible dès l'ouverture de l'application.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/home-page.webp" alt="Écran d'accueil Spendler avec les dépenses du mois et le budget restant" width="280" loading="lazy"><figcaption>Votre budget du mois, visible dès l'ouverture de l'application.</figcaption></figure>
 
 ## Conclusion
 

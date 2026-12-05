@@ -79,7 +79,7 @@ coverAlt: 手書きの家計簿ノートと、家計簿アプリを表示した�
 
 Spendlerは、銀行連携を使わない手入力型の家計簿アプリです。自分で記録するからこそ、支出を意識できます。そのうえで、入力は文字・音声・レシート撮影のどれでも数秒。カテゴリは自動で提案され、合計やグラフも自動で作られます。手書きの「意識する良さ」と、アプリの「手軽さ」の両方がほしい人に向いています。
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendlerのレポート画面。カテゴリ別の支出がグラフで表示されている" width="280" loading="lazy"><figcaption>カテゴリ別の支出が自動でグラフになります。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/report.webp" alt="Spendlerのレポート画面。カテゴリ別の支出がグラフで表示されている" width="280" loading="lazy"><figcaption>カテゴリ別の支出が自動でグラフになります。</figcaption></figure>
 
 ## まとめ
 

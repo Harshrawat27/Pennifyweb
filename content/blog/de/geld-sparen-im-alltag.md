@@ -65,7 +65,7 @@ Und das gesparte Geld? Gib ihm ein Ziel: [Notgroschen](/de/blog/notgroschen), Ur
 
 Mit Spendler trägst du Ausgaben in Sekunden ein, per Tippen, Sprache oder Kassenbon-Scan. Ohne Bankverbindung. In den Berichten nach Woche, Monat und Jahr siehst du, in welchen Kategorien du sparst, und mit Sparzielen gibst du dem gesparten Geld eine Aufgabe.
 
-<figure class="app-shot"><img src="/report.webp" alt="Spendler Bericht mit Ausgaben nach Kategorien" width="280" loading="lazy"><figcaption>Sieh, in welchen Kategorien deine Spartipps wirken.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/report.webp" alt="Spendler Bericht mit Ausgaben nach Kategorien" width="280" loading="lazy"><figcaption>Sieh, in welchen Kategorien deine Spartipps wirken.</figcaption></figure>
 
 ## Fazit
 

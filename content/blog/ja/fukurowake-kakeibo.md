@@ -72,7 +72,7 @@ coverAlt: 費目名が書かれた封筒にお札が分けて入れられてい�
 
 Spendlerでは、費目ごとに予算を設定できます。支出を記録すると、その費目の予算から自動で差し引かれ、あといくら残っているかがすぐにわかります。まさに「デジタルの封筒」です。現金もカードも、まとめて管理できます。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの費目ごとの予算画面" width="280" loading="lazy"><figcaption>費目ごとの予算が、デジタルの封筒の代わりになります。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの費目ごとの予算画面" width="280" loading="lazy"><figcaption>費目ごとの予算が、デジタルの封筒の代わりになります。</figcaption></figure>
 
 さらに、月ごとのレポートで費目別の支出を比べられるので、現金の袋分けでは難しかった振り返りも簡単です。
 

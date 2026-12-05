@@ -75,7 +75,7 @@ SpendlerはiPhone向けの手入力型家計簿アプリです。**銀行連携�
 - **向いている人：** 銀行連携に抵抗がある人、現金払いが多い人、支出を意識して節約したい人
 - **注意点：** iPhone専用で、記録は自分で入力します
 
-<figure class="app-shot"><img src="/home-page.webp" alt="Spendlerのホーム画面。今月の支出と予算、最近の取引が表示されている" width="280" loading="lazy"><figcaption>ホーム画面で今月の支出と予算の残りをひと目で確認できます。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/home-page.webp" alt="Spendlerのホーム画面。今月の支出と予算、最近の取引が表示されている" width="280" loading="lazy"><figcaption>ホーム画面で今月の支出と予算の残りをひと目で確認できます。</figcaption></figure>
 
 ## タイプ別比較表
 

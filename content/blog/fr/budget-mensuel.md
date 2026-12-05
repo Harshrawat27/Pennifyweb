@@ -103,7 +103,7 @@ Si vous ne savez pas par où commencer, la règle 50/30/20 donne un point de dé
 
 Avec Spendler, vous définissez un budget mensuel global et des budgets par catégorie, puis vous enregistrez chaque dépense en quelques secondes (y compris en espèces). L'écran d'accueil montre en permanence ce que vous avez dépensé ce mois-ci et ce qu'il vous reste. Les charges fixes et abonnements peuvent être enregistrés comme paiements récurrents, avec un rappel la veille de chaque échéance.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Écran Spendler des budgets par catégorie et des objectifs d'épargne" width="280" loading="lazy"><figcaption>Budgets par catégorie et objectifs d'épargne au même endroit.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Écran Spendler des budgets par catégorie et des objectifs d'épargne" width="280" loading="lazy"><figcaption>Budgets par catégorie et objectifs d'épargne au même endroit.</figcaption></figure>
 
 ## Check-list du budget mensuel
 

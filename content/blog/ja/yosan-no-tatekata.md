@@ -78,7 +78,7 @@ coverAlt: ノートに書かれた予算表と電卓、コーヒーカップ
 
 Spendlerでは、月全体の予算と費目ごとの予算を設定でき、あといくら使えるかがすぐに分かります。支出は入力・音声・レシート読み取りで記録でき、週・月・年のレポートで振り返りも簡単です。
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの費目別予算" width="280" loading="lazy"><figcaption>費目ごとの予算と残りの金額。</figcaption></figure>
+<figure class="app-shot"><img src="/app/ja/plan-budgets-for-category-and-for-goals.webp" alt="Spendlerの費目別予算" width="280" loading="lazy"><figcaption>費目ごとの予算と残りの金額。</figcaption></figure>
 
 ## まとめ
 

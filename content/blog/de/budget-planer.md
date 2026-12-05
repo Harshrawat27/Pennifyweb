@@ -99,7 +99,7 @@ Nimm dir fünf Minuten: Wo lagst du über dem Plan, wo darunter? Passe die Budge
 
 In Spendler setzt du ein Monatsbudget und Budgets für einzelne Kategorien. Jede erfasste Ausgabe wird automatisch angerechnet, und auf dem Startbildschirm siehst du, wie viel Prozent deines Budgets schon verbraucht sind. Für Sparziele legst du eigene Ziele mit Zielbetrag an, und wiederkehrende Zahlungen hast du mit Erinnerung vor der Fälligkeit im Blick.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Planungsansicht mit Budgets pro Kategorie und Sparzielen" width="280" loading="lazy"><figcaption>Budgets und Sparziele für den Monat planen.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Planungsansicht mit Budgets pro Kategorie und Sparzielen" width="280" loading="lazy"><figcaption>Budgets und Sparziele für den Monat planen.</figcaption></figure>
 
 ## Checkliste für deinen Monatsplan
 

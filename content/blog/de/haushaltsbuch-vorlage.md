@@ -66,7 +66,7 @@ Eine Tabelle ist ein guter Start, hat aber einen großen Haken: Die meisten Ausg
 
 Spendler funktioniert wie diese Vorlage, nur auf dem iPhone: Du hast Budgets pro Kategorie, eine Monatsübersicht und Auswertungen – und erfasst Ausgaben in Sekunden direkt nach dem Bezahlen, per Eingabe, Sprache oder Foto vom Kassenbon. Die Kategorie schlägt die App automatisch vor, und du brauchst keine Bankverbindung.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Budgets pro Kategorie und Sparziele" width="280" loading="lazy"><figcaption>Budgets pro Kategorie – wie in der Vorlage, nur immer dabei.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Budgets pro Kategorie und Sparziele" width="280" loading="lazy"><figcaption>Budgets pro Kategorie – wie in der Vorlage, nur immer dabei.</figcaption></figure>
 
 ## Häufige Fragen
 

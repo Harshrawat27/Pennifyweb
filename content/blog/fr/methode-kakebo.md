@@ -63,7 +63,7 @@ Traditionnellement, le Kakebo s'écrit à la main, et l'écriture fait partie de
 
 Une solution qui plaît à beaucoup : noter les dépenses au fil de l'eau dans une application, et garder le carnet pour le bilan mensuel. Dans Spendler, vous pouvez créer vos propres catégories, dont les quatre du Kakebo, saisir chaque dépense en quelques secondes et consulter le rapport du mois pour votre bilan.
 
-<figure class="app-shot"><img src="/report.webp" alt="Rapport Spendler des dépenses par catégorie" width="280" loading="lazy"><figcaption>Le rapport mensuel facilite le bilan du Kakebo.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/report.webp" alt="Rapport Spendler des dépenses par catégorie" width="280" loading="lazy"><figcaption>Le rapport mensuel facilite le bilan du Kakebo.</figcaption></figure>
 
 ## Pour commencer
 

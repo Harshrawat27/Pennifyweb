@@ -70,7 +70,7 @@ Ein Gesamtbudget ist schnell überschritten, ohne dass du es merkst. Grenzen fü
 
 Mit Spendler erfasst du jede Ausgabe in Sekunden: tippen, sprechen oder Kassenbon scannen. Spendler schlägt die Kategorie vor, zeigt dir in Echtzeit, wie viel in jedem Budget noch übrig ist, und mit Sparzielen siehst du deinen Notgroschen wachsen. Eine Bankverbindung brauchst du nicht.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Budgets und Sparziele" width="280" loading="lazy"><figcaption>Budgets pro Kategorie und Sparziele auf einen Blick.</figcaption></figure>
+<figure class="app-shot"><img src="/app/de/plan-budgets-for-category-and-for-goals.webp" alt="Spendler Budgets und Sparziele" width="280" loading="lazy"><figcaption>Budgets pro Kategorie und Sparziele auf einen Blick.</figcaption></figure>
 
 ## Fazit
 

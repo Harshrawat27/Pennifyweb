@@ -78,7 +78,7 @@ Vos chiffres seront différents, mais l'effet cumulé est réel.
 
 Créez un budget Courses dans Spendler et notez chaque passage en caisse, très vite grâce au scan du ticket. Vous voyez à tout moment ce qu'il vous reste pour le mois, et les rapports montrent si vos astuces fonctionnent.
 
-<figure class="app-shot"><img src="/plan-budgets-for-category-and-for-goals.webp" alt="Budget courses dans Spendler" width="280" loading="lazy"><figcaption>Votre budget courses et ce qu'il reste.</figcaption></figure>
+<figure class="app-shot"><img src="/app/fr/plan-budgets-for-category-and-for-goals.webp" alt="Budget courses dans Spendler" width="280" loading="lazy"><figcaption>Votre budget courses et ce qu'il reste.</figcaption></figure>
 
 ## En résumé
 
