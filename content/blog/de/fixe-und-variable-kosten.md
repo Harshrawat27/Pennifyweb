@@ -1,7 +1,8 @@
 ---
-title: "Fixe und variable Kosten im Haushalt: Beispiele und Liste"
+title: "Fixe und variable Kosten im Haushalt: Beispiele, Liste und Unterschied"
 description: Was sind fixe und variable Kosten im Privathaushalt? Mit Liste, Beispielen, Rechenbeispiel und Tipps, wie du beide Kostenarten senkst.
 date: 2026-12-01
+updated: 2026-12-05
 keyword: variable kosten
 cover: /blog/de-fixe-und-variable-kosten.webp
 coverAlt: Zwei Stapel Münzen, einer gleichmäßig, einer unregelmäßig, als Symbol für fixe und variable Kosten

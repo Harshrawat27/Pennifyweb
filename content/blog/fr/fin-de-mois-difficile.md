@@ -41,7 +41,7 @@ Vêtements, objets, électronique : un peu d'argent rapide sur les sites d'occ
 Pendant un mois, notez tout. Vous découvrirez sûrement des postes qui vous surprendront. Voir [suivre ses dépenses](/fr/blog/suivre-ses-depenses).
 
 ### 7. Calculez votre reste à vivre
-Revenus moins charges fixes : c'est ce qu'il vous reste vraiment pour vivre. Voir [reste à vivre](/fr/blog/reste-a-vivre).
+Revenus moins [charges fixes](/fr/blog/charges-fixes-et-variables) : c'est ce qu'il vous reste vraiment pour vivre. Voir [reste à vivre](/fr/blog/reste-a-vivre).
 
 ### 8. Réduisez vos charges fixes
 Forfait mobile, assurances, abonnements, énergie : chaque euro gagné ici l'est tous les mois. Voir [résilier ses abonnements](/fr/blog/resilier-abonnements).

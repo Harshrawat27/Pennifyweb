@@ -1,7 +1,8 @@
 ---
-title: How to Budget for Christmas Without Starting January Broke
+title: "How to Budget for Christmas (and Still Have Money in January)"
 description: A simple 6-step Christmas budget: set one total, split it across gifts, food, travel and the extras people forget, then track it so January stays calm.
 date: 2026-11-29
+updated: 2026-12-05
 keyword: how to budget for christmas
 cover: /blog/en-how-to-budget-for-christmas.webp
 coverAlt: Wrapped gifts next to a small notebook and calculator
@@ -84,6 +85,15 @@ If you're reading this in mid-December and you're already over, don't panic:
 2. Return anything you bought on impulse and don't love.
 3. Cut the remaining categories (decorations, events, buffer) before cutting gifts you've promised.
 4. If you have to use a credit card, make a plan to pay it off by a specific month, and write that payment into your January budget.
+
+## Budgeting between Christmas and January
+
+The week between Christmas and New Year is where many budgets quietly break. Sales start, you're off work, and the holiday mood makes spending feel normal. A few simple rules help:
+
+- **Set a small "gap week" budget.** Decide on one number for Dec 26 to Dec 31, covering outings, leftovers shopping and any sales you really want.
+- **Check your January bills now.** Rent, subscriptions, insurance and the credit card bill from December all land in early January. Know the total before you spend anything else.
+- **Delay sale purchases by 48 hours.** If you still want it two days later and it fits the gap-week budget, buy it.
+- **Do a quick money check on January 1.** Add up what Christmas actually cost and compare it with your plan. It takes ten minutes and makes next year's budget much easier.
 
 ## Start next year's fund in January
 

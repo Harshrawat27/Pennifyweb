@@ -1,7 +1,8 @@
 ---
-title: "Haushaltsbuch-App: 5 Optionen im Vergleich (mit und ohne Bankverbindung)"
-description: Haushaltsbuch-App gesucht? Wir vergleichen Apps mit Kontoanbindung und Apps für manuelle Eingabe – mit Vor- und Nachteilen und für wen sich welche eignet.
+title: "Haushaltsbuch-App Vergleich 2026: 5 Apps mit und ohne Bankverbindung"
+description: Welche Haushaltsbuch-App ist die beste für dich? 5 Apps im Vergleich – mit Kontoanbindung oder manueller Eingabe, kostenlos oder Abo, mit Vor- und Nachteilen.
 date: 2026-11-29
+updated: 2026-12-05
 keyword: haushaltsbuch app
 cover: /blog/de-haushaltsbuch-app.webp
 coverAlt: Mehrere Smartphones mit unterschiedlichen Haushaltsbuch-Apps nebeneinander

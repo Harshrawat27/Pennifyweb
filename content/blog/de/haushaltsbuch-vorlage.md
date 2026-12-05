@@ -20,7 +20,7 @@ Die Vorlage besteht aus zwei Tabellenblättern:
 ### 1. Übersicht
 
 - **Einnahmen:** Gehalt, Nebeneinkommen, Sonstiges – mit automatischer Summe
-- **Ausgaben nach Kategorie:** 12 typische Kategorien von „Wohnen & Nebenkosten“ bis „Sparen / Notgroschen“
+- **Ausgaben nach Kategorie:** 12 typische Kategorien von „Wohnen & Nebenkosten“ bis „Sparen / [Notgroschen](/de/blog/notgroschen)“
 - **Budget, Ist und Differenz:** Du trägst dein Budget ein, die Ist-Werte rechnen sich automatisch aus deinen Ausgaben. Überschreitungen erscheinen rot.
 - **Übrig:** Einnahmen minus Ausgaben auf einen Blick
 

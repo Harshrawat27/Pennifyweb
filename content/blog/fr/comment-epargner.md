@@ -25,7 +25,7 @@ Vous ne pouvez pas trouver d'argent à épargner sans savoir où part le vôtre.
 
 ### 2. Calculez votre reste à vivre
 
-Soustrayez vos charges fixes (loyer, factures, assurances, crédits) de vos revenus. Le résultat est votre [reste à vivre](/fr/blog/reste-a-vivre) : c'est dans cette enveloppe que se trouve votre marge d'épargne.
+Soustrayez vos [charges fixes](/fr/blog/charges-fixes-et-variables) (loyer, factures, assurances, crédits) de vos revenus. Le résultat est votre [reste à vivre](/fr/blog/reste-a-vivre) : c'est dans cette enveloppe que se trouve votre marge d'épargne.
 
 ### 3. Fixez un montant réaliste
 

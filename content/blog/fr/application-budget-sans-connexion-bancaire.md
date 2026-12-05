@@ -52,7 +52,7 @@ Si vous préférez Excel, téléchargez notre [tableau de budget](/fr/blog/table
 
 Spendler est entièrement pensé pour une saisie manuelle ultra-rapide. Vous enregistrez une dépense au clavier, à la voix (« 12 euros déjeuner ») ou en scannant le ticket, et Spendler suggère la catégorie.
 
-- Budget mensuel et budgets par catégorie, avec le reste en temps réel
+- [Budget mensuel](/fr/blog/budget-mensuel) et budgets par catégorie, avec le reste en temps réel
 - Rapports par semaine, mois et année
 - Objectifs d'épargne et liste d'abonnements avec rappels
 - Plus de 25 devises, pratique en voyage

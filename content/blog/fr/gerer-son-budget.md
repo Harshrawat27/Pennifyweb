@@ -28,7 +28,7 @@ Quelques règles pour que cela fonctionne :
 - **Les charges fixes** (loyer, factures, assurances, abonnements, crédits) reviennent chaque mois. On les optimise une fois : en changeant de contrat, en résiliant ce qui ne sert plus.
 - **Les dépenses variables** (courses, sorties, shopping, carburant) dépendent de vos choix quotidiens. C'est là qu'un budget est utile.
 
-En soustrayant vos charges fixes de vos revenus, vous obtenez votre [reste à vivre](/fr/blog/reste-a-vivre) : la somme réellement disponible pour vivre.
+En soustrayant vos [charges fixes](/fr/blog/charges-fixes-et-variables) de vos revenus, vous obtenez votre [reste à vivre](/fr/blog/reste-a-vivre) : la somme réellement disponible pour vivre.
 
 ## Habitude 3 : se fixer un budget par catégorie
 

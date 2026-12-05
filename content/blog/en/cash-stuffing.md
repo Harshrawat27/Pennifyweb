@@ -1,7 +1,8 @@
 ---
-title: "Cash Stuffing: How It Works (and a Digital Version)"
+title: "Cash Stuffing: How to Start (Plus a Digital Cash Stuffing Method)"
 description: Cash stuffing means putting your budget into labeled envelopes of cash. Here's how it works, its pros and cons, and how to do the same thing digitally.
 date: 2026-12-01
+updated: 2026-12-05
 keyword: cash stuffing
 cover: /blog/en-cash-stuffing.webp
 coverAlt: Labeled budget envelopes with cash for groceries, fun and gas

@@ -71,7 +71,7 @@ Viele kombinieren beides: Im Alltag erfassen sie Ausgaben per App, weil das unte
 
 ## Spendler: das Haushaltsbuch für unterwegs
 
-Spendler ist eine Haushaltsbuch-App für das iPhone, die das größte Problem der Excel-Tabelle löst: das Eintragen unterwegs. Eine Ausgabe ist in wenigen Sekunden erfasst – per Tippen, per Sprache oder per Foto vom Kassenbon. Spendler ordnet sie automatisch einer Kategorie zu. Budgets, Sparziele, eine Abo-Übersicht und Auswertungen nach Woche, Monat und Jahr sind eingebaut. Spendler braucht keine Bankverbindung und funktioniert auch offline.
+Spendler ist eine [Haushaltsbuch-App](/de/blog/haushaltsbuch-app) für das iPhone, die das größte Problem der Excel-Tabelle löst: das Eintragen unterwegs. Eine Ausgabe ist in wenigen Sekunden erfasst – per Tippen, per Sprache oder per Foto vom Kassenbon. Spendler ordnet sie automatisch einer Kategorie zu. Budgets, Sparziele, eine Abo-Übersicht und Auswertungen nach Woche, Monat und Jahr sind eingebaut. Spendler braucht keine Bankverbindung und funktioniert auch offline.
 
 <figure class="app-shot"><img src="/home-page.webp" alt="Spendler Startbildschirm mit Monatsausgaben und Budget" width="280" loading="lazy"><figcaption>Ausgaben und Budget des Monats direkt auf dem Startbildschirm.</figcaption></figure>
 

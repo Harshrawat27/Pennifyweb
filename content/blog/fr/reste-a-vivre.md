@@ -7,7 +7,7 @@ cover: /blog/fr-reste-a-vivre.webp
 coverAlt: Un portefeuille avec quelques billets restants après le paiement des factures
 ---
 
-Le reste à vivre est l'un des indicateurs les plus utiles pour comprendre sa situation financière. C'est la somme dont vous disposez réellement chaque mois pour vivre (manger, vous déplacer, vous habiller, vous faire plaisir) une fois toutes vos charges fixes payées.
+Le reste à vivre est l'un des indicateurs les plus utiles pour comprendre sa situation financière. C'est la somme dont vous disposez réellement chaque mois pour vivre (manger, vous déplacer, vous habiller, vous faire plaisir) une fois toutes vos [charges fixes](/fr/blog/charges-fixes-et-variables) payées.
 
 Les banques l'utilisent pour évaluer une demande de crédit, mais c'est surtout un excellent outil pour piloter votre propre budget.
 

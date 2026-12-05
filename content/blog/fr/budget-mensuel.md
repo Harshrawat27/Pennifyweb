@@ -23,7 +23,7 @@ Si vos revenus varient, prenez une estimation prudente, plutôt basse. Mieux vau
 
 ## Étape 2 : listez vos charges fixes
 
-Les charges fixes reviennent chaque mois, pour un montant à peu près identique :
+Les [charges fixes](/fr/blog/charges-fixes-et-variables) reviennent chaque mois, pour un montant à peu près identique :
 
 - loyer ou crédit immobilier, charges
 - électricité, gaz, eau
@@ -97,7 +97,7 @@ Chaque euro a une destination. Le poste « imprévus » n'est pas du gaspillage 
 
 ## Une règle simple pour démarrer : 50/30/20
 
-Si vous ne savez pas par où commencer, la règle 50/30/20 donne un point de départ : 50 % pour les besoins, 30 % pour les envies, 20 % pour l'épargne. Ce n'est qu'un repère, à adapter à votre situation, notamment si votre loyer est élevé.
+Si vous ne savez pas par où commencer, la [règle 50/30/20](/fr/blog/regle-50-30-20) donne un point de départ : 50 % pour les besoins, 30 % pour les envies, 20 % pour l'épargne. Ce n'est qu'un repère, à adapter à votre situation, notamment si votre loyer est élevé.
 
 ## Gérer son budget mensuel avec Spendler
 

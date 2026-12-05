@@ -1,7 +1,8 @@
 ---
-title: Budget Categories: The Complete List (50+ Examples)
-description: A complete list of budget categories and subcategories, with examples for each, plus how to choose the right ones and how many you really need.
+title: "Budget Categories List: 50+ Examples for Every Budget"
+description: "A complete budget categories list: 10 main spending categories and 50+ subcategory examples, plus how many categories you need and how to pick yours."
 date: 2026-11-30
+updated: 2026-12-05
 keyword: budget categories
 cover: /blog/en-budget-categories.webp
 coverAlt: Colorful folders labeled with spending categories like groceries, rent and travel

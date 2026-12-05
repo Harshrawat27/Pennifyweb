@@ -71,7 +71,7 @@ L'énergie fait partie des [charges fixes et variables](/fr/blog/charges-fixes-e
 
 ## Comment Spendler vous aide
 
-Notez vos factures d'énergie dans une catégorie dédiée dans Spendler. Les rapports par mois et par année montrent l'évolution de vos dépenses de chauffage, et votre budget mensuel vous aide à anticiper les mois les plus chers de l'hiver.
+Notez vos factures d'énergie dans une catégorie dédiée dans Spendler. Les rapports par mois et par année montrent l'évolution de vos dépenses de chauffage, et votre [budget mensuel](/fr/blog/budget-mensuel) vous aide à anticiper les mois les plus chers de l'hiver.
 
 <figure class="app-shot"><img src="/app/fr/report.webp" alt="Rapport Spendler avec dépenses d'énergie" width="280" loading="lazy"><figcaption>Suivez l'évolution de vos dépenses d'énergie.</figcaption></figure>
 
