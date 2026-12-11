@@ -2,11 +2,13 @@
 title: "Pay Yourself First: Meaning, Method and How to Start"
 description: Pay yourself first means saving before you spend, not saving what's left. Here's how it works, how much to save, and how to start this month even on a tight budget.
 date: 2026-12-02
-updated: 2026-12-05
+updated: 2026-12-10
 keyword: pay yourself first
 cover: /blog/en-pay-yourself-first.webp
 coverAlt: A paycheck being split, with the first portion going into a piggy bank
 ---
+
+## What does pay yourself first mean?
 
 "Pay yourself first" is one of the oldest pieces of personal finance advice, and one of the most useful. The idea is simple: **as soon as you get paid, move a set amount into savings before you spend anything else.** Then you live on what's left.
 

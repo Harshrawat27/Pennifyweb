@@ -2,6 +2,7 @@
 title: "La méthode des enveloppes : comment gérer son budget avec des enveloppes"
 description: La méthode des enveloppes vous aide à ne plus dépasser votre budget. Voici comment la mettre en place, quelles enveloppes prévoir et comment l'appliquer sans espèces.
 date: 2026-12-04
+updated: 2026-12-10
 keyword: méthode des enveloppes
 cover: /blog/fr-methode-des-enveloppes.webp
 coverAlt: Des enveloppes étiquetées contenant des billets en euros sur une table
@@ -11,7 +12,7 @@ La méthode des enveloppes est l'une des façons les plus simples de tenir un bu
 
 Popularisée à nouveau sur les réseaux sociaux sous le nom de « cash stuffing », cette méthode séduit parce qu'elle rend l'argent concret.
 
-## Comment fonctionne la méthode des enveloppes
+## Comment gérer son budget avec des enveloppes ?
 
 1. **Calculez vos revenus du mois.** Salaire, allocations, revenus complémentaires.
 2. **Mettez de côté les charges fixes.** Loyer, assurances, abonnements restent prélevés sur votre compte.

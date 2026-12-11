@@ -2,10 +2,13 @@
 title: "Sinking Funds: What They Are and How to Set Them Up"
 description: A sinking fund is money you save a little at a time for a cost you know is coming. Here's how to set them up, with examples and a simple formula.
 date: 2026-12-02
+updated: 2026-12-10
 keyword: sinking funds
 cover: /blog/en-sinking-funds.webp
 coverAlt: Several small labeled jars of coins for car, holidays and gifts
 ---
+
+## What is a sinking fund?
 
 A sinking fund is money you set aside a little at a time for a specific expense you know is coming: car repairs, holiday gifts, an annual insurance bill, a vacation. Instead of paying for it all at once when it arrives, you've already saved for it.
 

@@ -2,17 +2,19 @@
 title: "Cash Stuffing: How to Start (Plus a Digital Cash Stuffing Method)"
 description: Cash stuffing means putting your budget into labeled envelopes of cash. Here's how it works, its pros and cons, and how to do the same thing digitally.
 date: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-10
 keyword: cash stuffing
 cover: /blog/en-cash-stuffing.webp
 coverAlt: Labeled budget envelopes with cash for groceries, fun and gas
 ---
 
+## What is cash stuffing?
+
 Cash stuffing is a budgeting method where you withdraw your spending money in cash and divide it into labeled envelopes, one for each category: groceries, gas, eating out, fun money and so on. When an envelope is empty, you stop spending in that category until the next paycheck.
 
 It became popular on social media, but the idea is old. It's a modern take on the envelope system people used long before bank cards existed. And it works for one simple reason: it makes spending physical and limited.
 
-## How cash stuffing works, step by step
+## How to start cash stuffing, step by step
 
 ### 1. Know your monthly income and fixed bills
 
