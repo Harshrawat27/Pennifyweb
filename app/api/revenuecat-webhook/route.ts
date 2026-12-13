@@ -4,6 +4,9 @@ import { NextRequest, NextResponse } from 'next/server';
 
 const convex = new ConvexHttpClient(process.env.NEXT_PUBLIC_CONVEX_URL!);
 const WEBHOOK_SECRET = process.env.REVENUECAT_WEBHOOK_SECRET ?? '';
+// Proves to Convex that subscription writes come from this route. Must match
+// the CONVEX_WEBHOOK_SECRET set on the Convex deployment.
+const CONVEX_WEBHOOK_SECRET = process.env.CONVEX_WEBHOOK_SECRET ?? '';
 
 // RevenueCat event types we care about
 const ACTIVE_EVENTS = new Set([
@@ -67,6 +70,7 @@ export async function POST(req: NextRequest) {
     console.log(`[RC Webhook] TRANSFER: ${fromUserId} → ${toUserId}`);
     try {
       await convex.mutation(api.preferences.transferSubscription, {
+        secret: CONVEX_WEBHOOK_SECRET,
         fromUserId,
         toUserId,
       });
@@ -106,6 +110,7 @@ export async function POST(req: NextRequest) {
 
   try {
     await convex.mutation(api.preferences.updateSubscriptionFromWebhook, {
+      secret: CONVEX_WEBHOOK_SECRET,
       userId,
       subscriptionStatus: status,
       subscriptionExpiresAt: expiresAt,

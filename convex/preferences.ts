@@ -1,5 +1,6 @@
-import { v } from 'convex/values';
-import { mutation, query } from './_generated/server';
+import { ConvexError, v, type Infer } from 'convex/values';
+import { internal } from './_generated/api';
+import { internalMutation, mutation, query, type MutationCtx } from './_generated/server';
 import { requireAuth } from './lib/auth';
 
 export const get = query({
@@ -62,71 +63,101 @@ export const updateTrackIncome = mutation({
   },
 });
 
+const subscriptionStatusValidator = v.union(
+  v.literal('none'),
+  v.literal('monthly'),
+  v.literal('yearly'),
+  v.literal('lifetime'),
+  v.literal('expired')
+);
+
+/**
+ * The webhook functions below are public Convex mutations (the Next.js webhook
+ * route calls them over HTTP), so they must prove the caller is that route.
+ * Fails closed: with no CONVEX_WEBHOOK_SECRET configured, nothing is accepted.
+ */
+function requireWebhookSecret(secret: string) {
+  const expected = process.env.CONVEX_WEBHOOK_SECRET ?? '';
+  let diff = expected.length === secret.length ? 0 : 1;
+  for (let i = 0; i < Math.min(expected.length, secret.length); i++) {
+    diff |= expected.charCodeAt(i) ^ secret.charCodeAt(i);
+  }
+  if (!expected || diff !== 0) throw new ConvexError('Unauthorized');
+}
+
+/** Writes a status, except that lifetime is permanent and never downgraded. */
+async function applyStatus(
+  ctx: MutationCtx,
+  userId: string,
+  subscriptionStatus: Infer<typeof subscriptionStatusValidator>,
+  subscriptionExpiresAt?: string
+) {
+  const existing = await ctx.db
+    .query('user_preferences')
+    .withIndex('by_user', (q) => q.eq('userId', userId))
+    .first();
+  if (!existing) return;
+  // A later event from an old monthly/yearly plan (e.g. its EXPIRATION) must
+  // never downgrade a lifetime buyer.
+  if (existing.subscriptionStatus === 'lifetime' && subscriptionStatus !== 'lifetime') return;
+  const patch: Record<string, unknown> = { subscriptionStatus };
+  if (subscriptionExpiresAt !== undefined) patch.subscriptionExpiresAt = subscriptionExpiresAt;
+  await ctx.db.patch(existing._id, patch);
+}
+
+/**
+ * Called by the app right after a purchase or restore. The status the app
+ * sends is NOT trusted (any signed-in user could claim "lifetime"): instead we
+ * ask RevenueCat's servers what this user really owns and write that. The
+ * arguments stay the same so already-installed app versions keep working.
+ */
 export const updateSubscription = mutation({
   args: {
     userId: v.string(),
-    subscriptionStatus: v.union(
-      v.literal('none'),
-      v.literal('monthly'),
-      v.literal('yearly'),
-      v.literal('lifetime'),
-      v.literal('expired')
-    ),
+    subscriptionStatus: subscriptionStatusValidator,
     subscriptionExpiresAt: v.optional(v.string()),
   },
-  handler: async (ctx, { userId, subscriptionStatus, subscriptionExpiresAt }) => {
+  handler: async (ctx, { userId }) => {
     await requireAuth(ctx, userId);
-    const existing = await ctx.db
-      .query('user_preferences')
-      .withIndex('by_user', (q) => q.eq('userId', userId))
-      .first();
-    if (existing) {
-      // Lifetime is permanent: a later event from an old monthly/yearly plan
-      // (e.g. its EXPIRATION) must never downgrade a lifetime buyer.
-      if (existing.subscriptionStatus === 'lifetime' && subscriptionStatus !== 'lifetime') return;
-      const patch: Record<string, unknown> = { subscriptionStatus };
-      if (subscriptionExpiresAt !== undefined) patch.subscriptionExpiresAt = subscriptionExpiresAt;
-      await ctx.db.patch(existing._id, patch);
-    }
+    await ctx.scheduler.runAfter(0, internal.subscriptionSync.verifyWithRevenueCat, { userId });
   },
 });
 
-// Called by the webhook API route — no user auth, verified by REVENUECAT_WEBHOOK_SECRET in the API route
-export const updateSubscriptionFromWebhook = mutation({
+/** Used by subscriptionSync after RevenueCat confirmed the purchase. */
+export const applyVerifiedStatus = internalMutation({
   args: {
     userId: v.string(),
-    subscriptionStatus: v.union(
-      v.literal('none'),
-      v.literal('monthly'),
-      v.literal('yearly'),
-      v.literal('lifetime'),
-      v.literal('expired')
-    ),
+    subscriptionStatus: subscriptionStatusValidator,
     subscriptionExpiresAt: v.optional(v.string()),
   },
   handler: async (ctx, { userId, subscriptionStatus, subscriptionExpiresAt }) => {
-    const existing = await ctx.db
-      .query('user_preferences')
-      .withIndex('by_user', (q) => q.eq('userId', userId))
-      .first();
-    if (existing) {
-      // Lifetime is permanent: a later event from an old monthly/yearly plan
-      // (e.g. its EXPIRATION) must never downgrade a lifetime buyer.
-      if (existing.subscriptionStatus === 'lifetime' && subscriptionStatus !== 'lifetime') return;
-      const patch: Record<string, unknown> = { subscriptionStatus };
-      if (subscriptionExpiresAt !== undefined) patch.subscriptionExpiresAt = subscriptionExpiresAt;
-      await ctx.db.patch(existing._id, patch);
-    }
+    await applyStatus(ctx, userId, subscriptionStatus, subscriptionExpiresAt);
   },
 });
 
-// Called by webhook on TRANSFER event — copies subscription from old user to new, revokes from old
+// Called by the RevenueCat webhook API route, which passes CONVEX_WEBHOOK_SECRET.
+export const updateSubscriptionFromWebhook = mutation({
+  args: {
+    secret: v.string(),
+    userId: v.string(),
+    subscriptionStatus: subscriptionStatusValidator,
+    subscriptionExpiresAt: v.optional(v.string()),
+  },
+  handler: async (ctx, { secret, userId, subscriptionStatus, subscriptionExpiresAt }) => {
+    requireWebhookSecret(secret);
+    await applyStatus(ctx, userId, subscriptionStatus, subscriptionExpiresAt);
+  },
+});
+
+// Called by the webhook route on TRANSFER (with CONVEX_WEBHOOK_SECRET) — copies subscription from old user to new, revokes from old
 export const transferSubscription = mutation({
   args: {
+    secret: v.string(),
     fromUserId: v.string(),
     toUserId: v.string(),
   },
-  handler: async (ctx, { fromUserId, toUserId }) => {
+  handler: async (ctx, { secret, fromUserId, toUserId }) => {
+    requireWebhookSecret(secret);
     const fromPrefs = await ctx.db
       .query('user_preferences')
       .withIndex('by_user', (q) => q.eq('userId', fromUserId))

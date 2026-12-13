@@ -26,6 +26,7 @@ import type * as peopleDebts from "../peopleDebts.js";
 import type * as preferences from "../preferences.js";
 import type * as recurring from "../recurring.js";
 import type * as rules from "../rules.js";
+import type * as subscriptionSync from "../subscriptionSync.js";
 import type * as sync from "../sync.js";
 import type * as transactions from "../transactions.js";
 
@@ -54,6 +55,7 @@ declare const fullApi: ApiFromModules<{
   preferences: typeof preferences;
   recurring: typeof recurring;
   rules: typeof rules;
+  subscriptionSync: typeof subscriptionSync;
   sync: typeof sync;
   transactions: typeof transactions;
 }>;
