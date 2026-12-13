@@ -81,6 +81,18 @@ export const commitAll = mutation({
     const { userId } = args;
     await requireAuth(ctx, userId);
 
+    // Idempotent: onboarding is committed once per user. A second call (double
+    // tap on the last step, or the client's auto-finish firing twice) must not
+    // insert a second set of prefs/accounts/categories/goals. Convex mutations
+    // are serializable, so two concurrent calls can't both pass this check.
+    const existingPrefs = await ctx.db
+      .query('user_preferences')
+      .withIndex('by_user', (q) => q.eq('userId', userId))
+      .first();
+    if (existingPrefs) {
+      return { recurringPayments: [], alreadyCommitted: true as const };
+    }
+
     const identity = await ctx.auth.getUserIdentity();
     const email = identity?.email ?? undefined;
 
