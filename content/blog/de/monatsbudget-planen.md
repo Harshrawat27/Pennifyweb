@@ -1,7 +1,8 @@
 ---
-title: "Monatsbudget planen: Schritt für Schritt zum eigenen Budget"
-description: So planst du dein Monatsbudget in sechs Schritten, mit Beispielrechnung, sinnvollen Kategorien und Tipps, damit dein Budget den ganzen Monat hält.
+title: "Monatsbudget planen: So geht's in 6 Schritten (mit Beispielrechnung)"
+description: Monatsbudget planen leicht gemacht: 6 Schritte, eine konkrete Beispielrechnung, sinnvolle Kategorien und Tipps, damit dein Budget bis zum Monatsende hält.
 date: 2026-12-07
+updated: 2026-12-14
 keyword: monatsbudget planen
 cover: /blog/de-monatsbudget-planen.webp
 coverAlt: Ein Monatskalender mit Notizen zu Ausgaben und einem Taschenrechner

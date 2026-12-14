@@ -48,6 +48,7 @@ type LangMeta = {
     ctaTitle: string;
     ctaText: string;
     ctaButton: string;
+    related: string;
     privacy: string;
     terms: string;
     support: string;
@@ -77,6 +78,7 @@ export const BLOG_LANG_META: Record<BlogLang, LangMeta> = {
       ctaText:
         'Spendler is a simple expense tracker and budget app for iPhone: log spending in seconds, set budgets and reach your savings goals.',
       ctaButton: 'Download on the App Store',
+      related: 'Keep reading',
       privacy: 'Privacy',
       terms: 'Terms',
       support: 'Support',
@@ -104,6 +106,7 @@ export const BLOG_LANG_META: Record<BlogLang, LangMeta> = {
       ctaText:
         'Spendler ist ein einfaches Haushaltsbuch für das iPhone: Ausgaben in Sekunden erfassen, Budgets setzen und Sparziele erreichen.',
       ctaButton: 'Im App Store laden',
+      related: 'Das könnte dich auch interessieren',
       privacy: 'Datenschutz',
       terms: 'Nutzungsbedingungen',
       support: 'Support',
@@ -129,6 +132,7 @@ export const BLOG_LANG_META: Record<BlogLang, LangMeta> = {
       ctaTitle: '支出の記録は数秒で',
       ctaText: 'SpendlerはiPhone向けのシンプルな家計簿・予算管理アプリ。支出を数秒で記録し、予算と貯金目標を管理できます。',
       ctaButton: 'App Storeでダウンロード',
+      related: '関連記事',
       privacy: 'プライバシー',
       terms: '利用規約',
       support: 'サポート',
@@ -156,6 +160,7 @@ export const BLOG_LANG_META: Record<BlogLang, LangMeta> = {
       ctaText:
         'Spendler est une application de budget simple pour iPhone : notez vos dépenses en quelques secondes, fixez des budgets et atteignez vos objectifs d’épargne.',
       ctaButton: 'Télécharger dans l’App Store',
+      related: 'À lire aussi',
       privacy: 'Confidentialité',
       terms: 'Conditions',
       support: 'Support',
@@ -322,4 +327,84 @@ export function formatDate(date: string, lang: BlogLang) {
     BLOG_LANG_META[lang].dateLocale,
     { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }
   );
+}
+
+// ─── Related posts ───────────────────────────────────────────────────────────
+
+const STOPWORDS = new Set([
+  'with', 'your', 'that', 'this', 'from', 'what', 'when', 'than', 'they', 'into', 'every', 'which', 'actually', 'really',
+  'eine', 'einen', 'einem', 'einer', 'oder', 'mehr', 'dein', 'deine', 'deinen', 'dich', 'für', 'wie', 'was', 'mit', 'ohne', 'beim', 'jeden',
+  'pour', 'avec', 'sans', 'dans', 'votre', 'vos', 'comment', 'quel', 'quelle', 'plus', 'tout', 'tous', 'simple', 'simplement',
+  'guide', 'tipps', 'astuces', 'conseils', 'examples', 'beispiele', 'exemples', 'list', 'liste', 'step', 'steps', 'schritt', 'schritte',
+]);
+
+/** Topic tokens: character bigrams for Japanese, crude word stems otherwise. */
+function topicTokens(text: string, lang: BlogLang): Set<string> {
+  const t = text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const out = new Set<string>();
+  for (const word of t.split(' ')) {
+    if (lang === 'ja') {
+      for (let i = 0; i < word.length - 1; i++) out.add(word.slice(i, i + 2));
+    } else if (word.length >= 4 && !STOPWORDS.has(word) && !/^\d+$/.test(word)) {
+      out.add(word.slice(0, 6));
+    }
+  }
+  return out;
+}
+
+function similarity(a: Set<string>, b: Set<string>) {
+  if (!a.size || !b.size) return 0;
+  let shared = 0;
+  for (const g of a) if (b.has(g)) shared++;
+  return shared / Math.sqrt(a.size * b.size);
+}
+
+const topicText = (p: Post) =>
+  `${p.keyword ?? ''} ${p.keyword ?? ''} ${p.title} ${p.slug.replace(/-/g, ' ')} ${p.description}`;
+
+const relatedCache = new Map<string, Map<string, Post[]>>();
+
+/**
+ * Related posts for every live post of one language, computed together so the
+ * links are spread out: each post is ranked by topic similarity, and a post that
+ * has already been picked many times (or that this post already links to in its
+ * text) is pushed down a little. Deterministic, so every build gives the same
+ * result.
+ */
+function relatedForLang(lang: BlogLang, count: number): Map<string, Post[]> {
+  const key = `${lang}:${count}`;
+  const cached = relatedCache.get(key);
+  if (cached && !SHOW_DRAFTS) return cached;
+
+  const posts = getPosts(lang).filter((p) => SHOW_DRAFTS || (!p.draft && !p.scheduled));
+  const tokens = new Map(posts.map((p) => [p.slug, topicTokens(topicText(p), lang)]));
+  const used = new Map<string, number>();
+  const result = new Map<string, Post[]>();
+
+  // Process in a fixed order (oldest first, so older posts don't all point at the newest)
+  const order = [...posts].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.slug.localeCompare(b.slug)));
+  for (const post of order) {
+    const linkedFromHere = new Set([...post.html.matchAll(BLOG_LINK)].map((m) => m[1]));
+    const mine = tokens.get(post.slug)!;
+    const picks = posts
+      .filter((p) => p.slug !== post.slug)
+      .map((p) => {
+        let score = similarity(mine, tokens.get(p.slug)!);
+        score -= 0.04 * (used.get(p.slug) ?? 0);
+        if (linkedFromHere.has(p.url)) score -= 0.08;
+        return { p, score };
+      })
+      .sort((a, b) => b.score - a.score || a.p.slug.localeCompare(b.p.slug))
+      .slice(0, count)
+      .map((x) => x.p);
+    for (const p of picks) used.set(p.slug, (used.get(p.slug) ?? 0) + 1);
+    result.set(post.slug, picks);
+  }
+  relatedCache.set(key, result);
+  return result;
+}
+
+/** Up to `count` related live posts in the same language, for the end of a post. */
+export function getRelatedPosts(post: Post, count = 3): Post[] {
+  return relatedForLang(post.lang, count).get(post.slug) ?? [];
 }

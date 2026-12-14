@@ -2,11 +2,12 @@ import Link from 'next/link';
 import BlogShell from './BlogShell';
 import JsonLd from '@/components/JsonLd';
 import { appStoreUrl, SITE_NAME, SITE_URL } from '@/lib/site';
-import { BLOG_LANG_META, formatDate, type Post } from '@/lib/blog';
+import { BLOG_LANG_META, formatDate, getRelatedPosts, type Post } from '@/lib/blog';
 
 export default function BlogPostView({ post }: { post: Post }) {
   const meta = BLOG_LANG_META[post.lang];
   const url = `${SITE_URL}${post.url}`;
+  const related = getRelatedPosts(post);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -97,6 +98,25 @@ export default function BlogPostView({ post }: { post: Post }) {
             <img src='/applestore.svg' alt={meta.ui.ctaButton} height={48} className='blog-cta-badge' />
           </a>
         </aside>
+
+        {related.length > 0 && (
+          <nav className='blog-related' aria-label={meta.ui.related}>
+            <h2>{meta.ui.related}</h2>
+            <ul>
+              {related.map((r) => (
+                <li key={r.slug}>
+                  <Link href={r.url}>
+                    {r.cover && (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={r.cover} alt='' loading='lazy' width={1200} height={630} />
+                    )}
+                    <span>{r.title}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
       </article>
     </BlogShell>
   );

@@ -1,8 +1,8 @@
 ---
-title: "How to Budget for Christmas (and Still Have Money in January)"
-description: A simple 6-step Christmas budget: set one total, split it across gifts, food, travel and the extras people forget, then track it so January stays calm.
+title: "How to Budget for Christmas 2026: A Simple 6-Step Plan"
+description: A simple 6-step Christmas budget for 2026: set one total, split it across gifts, food, travel and the extras people forget, and still have money left in January.
 date: 2026-11-29
-updated: 2026-12-05
+updated: 2026-12-14
 keyword: how to budget for christmas
 cover: /blog/en-how-to-budget-for-christmas.webp
 coverAlt: Wrapped gifts next to a small notebook and calculator
