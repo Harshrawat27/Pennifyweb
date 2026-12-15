@@ -6,6 +6,7 @@ import { BUDGET_TOOL_PATH } from '@/lib/tools/budget-planner';
 import { SAVINGS_TOOL_PATH } from '@/lib/tools/savings';
 import { SINKING_FUND_PATH } from '@/lib/tools/sinking-fund';
 import { TEDORI_PATH } from '@/lib/tools/tedori';
+import { TOOLS_HUB_PATH } from '@/lib/tools';
 
 export const dynamic = 'force-static';
 
@@ -49,7 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     }));
 
-  const tools: MetadataRoute.Sitemap = BLOG_LANGS.flatMap((l) => [TOOL_PATH[l], BUDGET_TOOL_PATH[l], SAVINGS_TOOL_PATH[l]]).map((path) => ({
+  const tools: MetadataRoute.Sitemap = BLOG_LANGS.flatMap((l) => [TOOLS_HUB_PATH[l], TOOL_PATH[l], BUDGET_TOOL_PATH[l], SAVINGS_TOOL_PATH[l]]).map((path) => ({
     url: url(path),
     lastModified: now,
     changeFrequency: 'monthly' as const,

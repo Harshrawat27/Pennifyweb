@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { HOME_EN, HOME_LANG_LABELS, type HomeDict, type HomeLang } from '@/lib/home-i18n';
 import { APP_STORE_URL } from '@/lib/site';
+import { TOOLS, TOOLS_HUB_PATH, TOOLS_LABEL } from '@/lib/tools';
 
 const BADGE_HEIGHT = 52;
 
@@ -186,6 +187,9 @@ function Navbar({ t }: { t: HomeDict }) {
   const NAV_LINKS = [
     { label: t.nav.features, href: '#features' },
     { label: t.nav.reports, href: '#reports' },
+    ...(t.htmlLang in TOOLS_HUB_PATH
+      ? [{ label: TOOLS_LABEL[t.htmlLang as keyof typeof TOOLS_LABEL], href: TOOLS_HUB_PATH[t.htmlLang as keyof typeof TOOLS_HUB_PATH] }]
+      : []),
     { label: t.nav.blog, href: t.links.blog },
   ];
   return (
@@ -1073,6 +1077,18 @@ export default function HomePage({
               {t.footer.contact}
             </a>
           </div>
+          {t.htmlLang in TOOLS && (
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '8px 20px', fontSize: 13 }}>
+              <a className='footer-link' href={TOOLS_HUB_PATH[t.htmlLang as keyof typeof TOOLS_HUB_PATH]} style={{ color: '#fff', fontWeight: 700 }}>
+                {TOOLS_LABEL[t.htmlLang as keyof typeof TOOLS_LABEL]}
+              </a>
+              {TOOLS[t.htmlLang as keyof typeof TOOLS].map((tool) => (
+                <a key={tool.href} className='footer-link' href={tool.href}>
+                  {tool.title}
+                </a>
+              ))}
+            </div>
+          )}
           <div style={{ fontSize: 13, color: '#333' }}>
             © 2026 Spendler. {t.footer.rights}
           </div>

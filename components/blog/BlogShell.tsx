@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { appStoreUrl } from '@/lib/site';
 import { BLOG_LANG_META, BLOG_LANGS, type BlogLang } from '@/lib/blog';
+import { TOOLS, TOOLS_HUB_PATH, TOOLS_LABEL, TOOLS_LABEL_SHORT } from '@/lib/tools';
 
 export default function BlogShell({
   lang,
@@ -21,6 +22,10 @@ export default function BlogShell({
             <span>Spendler</span>
           </Link>
           <nav className='blog-nav'>
+            <Link href={TOOLS_HUB_PATH[lang]}>
+              <span className='nav-full'>{TOOLS_LABEL[lang]}</span>
+              <span className='nav-short'>{TOOLS_LABEL_SHORT[lang]}</span>
+            </Link>
             <Link href={meta.basePath}>Blog</Link>
             <a
               className='blog-nav-cta'
@@ -38,6 +43,16 @@ export default function BlogShell({
 
       <footer className='blog-footer'>
         <div className='blog-container blog-footer-inner'>
+          <nav aria-label={TOOLS_LABEL[lang]} className='blog-footer-tools'>
+            <Link href={TOOLS_HUB_PATH[lang]}>
+              <strong>{TOOLS_LABEL[lang]}</strong>
+            </Link>
+            {TOOLS[lang].map((t) => (
+              <Link key={t.href} href={t.href}>
+                {t.title}
+              </Link>
+            ))}
+          </nav>
           <span>© {new Date().getFullYear()} Spendler</span>
           <nav aria-label='Blog languages' className='blog-lang-switch'>
             {BLOG_LANGS.map((l) => (
