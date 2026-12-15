@@ -9,6 +9,8 @@ coverAlt: Un calendrier avec des piles de pièces de plus en plus hautes chaque 
 
 « Combien devrais-je épargner ? » La réponse classique : entre 10 et 20 % de vos revenus nets. C'est un bon repère, mais il ne convient pas à toutes les situations. Avec un loyer parisien, 20 % peut sembler impossible. En vivant chez vos parents, c'est peut-être trop peu.
 
+**Faites le calcul :** notre [simulateur d’épargne](/fr/tools/simulateur-epargne) gratuit vous indique combien mettre de côté chaque mois pour atteindre votre objectif.
+
 Voici les repères habituels et une méthode simple pour trouver votre propre montant.
 
 ## Les repères habituels

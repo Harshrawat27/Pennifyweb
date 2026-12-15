@@ -9,6 +9,8 @@ coverAlt: Ein Glas mit Münzen und einem kleinen Fähnchen mit einem Ziel darauf
 
 „Ich will mehr sparen“ ist ein guter Vorsatz, aber kein Ziel. Ohne konkreten Zweck und Betrag landet das Geld schnell wieder beim nächsten Online-Einkauf. Wer dagegen weiß, dass er bis Juli 1.500 Euro für den Urlaub braucht, spart viel konsequenter.
 
+**Tipp:** Mit dem kostenlosen [Sparrechner](/de/tools/sparrechner) rechnest du aus, wie viel du pro Monat für dein Ziel zurücklegen musst.
+
 So setzt du Sparziele, die du auch erreichst.
 
 ## Schritt 1: Konkret werden

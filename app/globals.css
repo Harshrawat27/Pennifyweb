@@ -315,6 +315,29 @@ body {
   .bp-dl-grid { grid-template-columns: 1fr; }
 }
 
+/* ─── Savings calculator ───── */
+.sv-rate { max-width: 220px; }
+.sv-rate input { text-align: left; }
+.sv-chart { margin-top: 20px; }
+.sv-bars { display: flex; align-items: flex-end; gap: 3px; height: 120px; }
+.sv-bar { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; }
+.sv-bar i { display: block; width: 100%; transition: height 0.35s ease; }
+.sv-bar i:first-child { border-radius: 3px 3px 0 0; }
+i.sv-dep { background: rgba(255, 255, 255, 0.32); }
+i.sv-int { background: #fff; }
+.sv-legend { display: flex; gap: 16px; margin-top: 10px; font-size: 12.5px; color: rgba(255, 255, 255, 0.7); }
+.sv-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
+.sv-table-wrap { display: grid; gap: 12px; justify-items: start; }
+.sv-table { width: 100%; border-collapse: collapse; font-size: 14px; background: #fff; border: 1px solid #ececec; border-radius: 18px; overflow: hidden; }
+.sv-table th { text-align: right; font-size: 12px; color: #8a8a8a; font-weight: 700; padding: 10px 14px; background: #f6f6f6; }
+.sv-table td { text-align: right; padding: 9px 14px; border-top: 1px solid #f0f0f0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sv-table th:first-child, .sv-table td:first-child { text-align: left; }
+.sv-table td:last-child { font-weight: 800; }
+@media (max-width: 640px) {
+  .sv-table { font-size: 12.5px; }
+  .sv-table th, .sv-table td { padding: 8px 8px; }
+}
+
 .blog-footer { border-top: 1px solid #eee; padding: 28px 0; font-size: 13.5px; color: #888; }
 .blog-footer-inner { display: flex; flex-wrap: wrap; gap: 16px 28px; justify-content: space-between; align-items: center; }
 .blog-footer a { color: #666; text-decoration: none; }

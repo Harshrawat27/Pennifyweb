@@ -9,6 +9,8 @@ coverAlt: A calendar with a small stack of coins growing taller each month
 
 "How much should I save?" is one of the most common money questions, and the answer you usually hear is "20% of your income." That's a fine starting point, but it doesn't fit everyone. If your rent eats half your paycheck, 20% might be impossible right now. If you live with your parents, 20% might be far too little.
 
+**Have a goal in mind?** Our free [savings goal calculator](/tools/savings-goal-calculator) shows exactly how much to save each month to reach it.
+
 This guide gives you the usual rules of thumb, then a simple way to find a number that actually fits your life.
 
 ## The common rules of thumb

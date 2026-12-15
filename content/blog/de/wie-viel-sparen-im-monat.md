@@ -9,6 +9,8 @@ coverAlt: Ein Kalender mit Münzstapeln, die von Monat zu Monat höher werden
 
 „Wie viel sollte ich eigentlich sparen?“ Die Standardantwort lautet meistens: 10 bis 20 % vom Nettoeinkommen. Das ist ein guter Richtwert, aber nicht für jede Lebenssituation realistisch. Wer in München Miete zahlt, hat andere Spielräume als jemand, der noch bei den Eltern wohnt.
 
+**Direkt ausrechnen:** Mit unserem kostenlosen [Sparrechner](/de/tools/sparrechner) siehst du, was aus deiner Sparrate wird oder wie viel du für dein Sparziel pro Monat brauchst.
+
 Hier findest du die gängigen Faustregeln und eine einfache Methode, mit der du deinen eigenen Betrag findest.
 
 ## Die gängigen Faustregeln
