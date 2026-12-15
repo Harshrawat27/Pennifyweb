@@ -9,6 +9,7 @@
  * - 協会けんぽ 令和8年度: 健康保険 全国平均 9.9%, 介護保険 1.62%, 子ども・子育て支援金 0.23% (労使折半).
  * - 厚生労働省 令和8年度 雇用保険料率: 労働者負担 5/1,000 (一般の事業).
  * - 厚生年金 18.3% (労使折半).
+ * Social insurance uses the 標準報酬月額 grade of (年収 ÷ 12); bonuses are not modelled separately.
  */
 
 export const TEDORI_RATES = {
@@ -63,6 +64,26 @@ export function incomeTaxBase(taxable: number): number {
   return t * 0.45 - 4_796_000;
 }
 
+/** 標準報酬月額（健康保険 第1〜50級）: [等級の月額, 報酬月額の上限（未満）] */
+const GRADES: [number, number][] = [
+  [58_000, 63_000], [68_000, 73_000], [78_000, 83_000], [88_000, 93_000], [98_000, 101_000],
+  [104_000, 107_000], [110_000, 114_000], [118_000, 122_000], [126_000, 130_000], [134_000, 138_000],
+  [142_000, 146_000], [150_000, 155_000], [160_000, 165_000], [170_000, 175_000], [180_000, 185_000],
+  [190_000, 195_000], [200_000, 210_000], [220_000, 230_000], [240_000, 250_000], [260_000, 270_000],
+  [280_000, 290_000], [300_000, 310_000], [320_000, 330_000], [340_000, 350_000], [360_000, 370_000],
+  [380_000, 395_000], [410_000, 425_000], [440_000, 455_000], [470_000, 485_000], [500_000, 515_000],
+  [530_000, 545_000], [560_000, 575_000], [590_000, 605_000], [620_000, 635_000], [650_000, 665_000],
+  [680_000, 695_000], [710_000, 730_000], [750_000, 770_000], [790_000, 810_000], [830_000, 855_000],
+  [880_000, 905_000], [930_000, 955_000], [980_000, 1_005_000], [1_030_000, 1_055_000], [1_090_000, 1_115_000],
+  [1_150_000, 1_175_000], [1_210_000, 1_235_000], [1_270_000, 1_295_000], [1_330_000, 1_355_000], [1_390_000, Infinity],
+];
+
+/** 報酬月額 → 標準報酬月額 */
+export function standardMonthly(monthlyPay: number): number {
+  for (const [grade, upper] of GRADES) if (monthlyPay < upper) return grade;
+  return 1_390_000;
+}
+
 export type TedoriResult = {
   gross: number;
   social: { health: number; care: number; child: number; pension: number; employment: number; total: number };
@@ -77,12 +98,13 @@ export function calculateTedori(gross: number, over40: boolean): TedoriResult {
   const R = TEDORI_RATES;
   const salary = Math.max(0, Math.round(gross || 0));
   const monthly = salary / 12;
-  const healthBase = Math.min(monthly, R.healthCapMonthly) * 12;
-  const pensionBase = Math.min(monthly, R.pensionCapMonthly) * 12;
-  const health = Math.round(healthBase * R.health);
-  const care = over40 ? Math.round(healthBase * R.care) : 0;
-  const child = Math.round(healthBase * R.child);
-  const pension = Math.round(pensionBase * R.pension);
+  const std = standardMonthly(monthly);
+  const healthStd = Math.min(std, R.healthCapMonthly);
+  const pensionStd = Math.min(Math.max(std, 88_000), R.pensionCapMonthly);
+  const health = Math.round(healthStd * R.health) * 12;
+  const care = over40 ? Math.round(healthStd * R.care) * 12 : 0;
+  const child = Math.round(healthStd * R.child) * 12;
+  const pension = Math.round(pensionStd * R.pension) * 12;
   const employment = Math.round(salary * R.employment);
   const socialTotal = health + care + child + pension + employment;
 
