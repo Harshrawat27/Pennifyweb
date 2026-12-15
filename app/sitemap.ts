@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { SITE_URL, LEGAL_LOCALES, HOME_LOCALES } from '@/lib/site';
 import { BLOG_LANG_META, BLOG_LANGS, getAllPosts, getPosts } from '@/lib/blog';
 import { TOOL_PATH } from '@/lib/tools/emergency-fund';
+import { BUDGET_TOOL_PATH } from '@/lib/tools/budget-planner';
 
 export const dynamic = 'force-static';
 
@@ -45,8 +46,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     }));
 
-  const tools: MetadataRoute.Sitemap = BLOG_LANGS.map((l) => ({
-    url: url(TOOL_PATH[l]),
+  const tools: MetadataRoute.Sitemap = BLOG_LANGS.flatMap((l) => [TOOL_PATH[l], BUDGET_TOOL_PATH[l]]).map((path) => ({
+    url: url(path),
     lastModified: now,
     changeFrequency: 'monthly' as const,
     priority: 0.8,

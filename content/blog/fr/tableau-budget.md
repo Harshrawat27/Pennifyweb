@@ -11,6 +11,8 @@ Vous voulez suivre votre budget sans passer des heures à construire un tableau 
 
 **[→ Télécharger le tableau de budget (Excel, .xlsx)](/downloads/tableau-budget.xlsx)**
 
+**[→ Nouveau : version annuelle 2027, 12 mois + bilan (.xlsx)](/downloads/tableau-budget-2027.xlsx)** · [PDF à imprimer](/downloads/tableau-budget-2027.pdf) · [Calcul du budget mensuel en ligne](/fr/tools/calcul-budget-mensuel)
+
 Il fonctionne avec Microsoft Excel, Google Sheets, Apple Numbers et LibreOffice. Pas d'inscription, pas d'adresse e-mail demandée.
 
 ## Ce que contient le tableau

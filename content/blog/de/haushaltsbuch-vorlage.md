@@ -11,6 +11,8 @@ Du willst ein Haushaltsbuch führen, aber nicht erst stundenlang eine Tabelle ba
 
 **[→ Haushaltsbuch-Vorlage herunterladen (Excel, .xlsx)](/downloads/haushaltsbuch-vorlage.xlsx)**
 
+**[→ Neu: Jahresversion 2027 mit 12 Monaten + Jahresübersicht (.xlsx)](/downloads/haushaltsbuch-vorlage-2027.xlsx)** · [PDF zum Ausdrucken](/downloads/haushaltsbuch-vorlage-2027.pdf) · [Online-Haushaltsrechner](/de/tools/haushaltsrechner)
+
 Die Datei funktioniert in Microsoft Excel, Apple Numbers, Google Tabellen und LibreOffice. Keine Anmeldung, keine E-Mail-Adresse nötig.
 
 ## Was steckt in der Vorlage?

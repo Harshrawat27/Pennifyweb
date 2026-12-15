@@ -9,6 +9,8 @@ coverAlt: A notebook with a simple monthly budget, a pen and a phone on a desk
 
 A budget isn't a punishment. It's a plan that tells your money where to go, so you stop wondering where it went. The good news: making one takes about an hour, and keeping it going takes a few minutes a week.
 
+**Want to try it with your own numbers?** Use our free [monthly budget calculator](/tools/monthly-budget-calculator), or grab the [2027 budget template for Excel](/downloads/monthly-budget-template-2027.xlsx).
+
 Here's how to make a budget in five steps.
 
 ## Step 1: Work out your monthly income

@@ -13,6 +13,8 @@ coverAlt: ノートパソコンに表示されたエクセルの家計簿と電�
 
 **[→ エクセル家計簿テンプレートをダウンロード（.xlsx）](/downloads/kakeibo-template.xlsx)**
 
+**[→ 2027年版（1月〜12月＋年間まとめ）をダウンロード（.xlsx）](/downloads/kakeibo-template-2027.xlsx)**　｜　[印刷用PDF](/downloads/kakeibo-template-2027.pdf)　｜　[ブラウザで使えるWeb版](/ja/tools/kakeibo-template)
+
 Microsoft Excel、Googleスプレッドシート、Apple Numbersで使えます。登録やメールアドレスの入力は不要です。
 
 ## テンプレートの内容
