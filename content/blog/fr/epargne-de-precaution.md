@@ -9,6 +9,8 @@ coverAlt: Une tirelire avec une bouée de sauvetage, symbole de sécurité finan
 
 L'épargne de précaution, c'est l'argent que vous gardez de côté pour faire face aux imprévus : une voiture en panne, une machine à laver à remplacer, une baisse de revenus, une dépense de santé. C'est la base de toute organisation financière, avant même d'investir.
 
+**Calculez votre montant :** notre [calculateur d’épargne de précaution](/fr/tools/calcul-epargne-de-precaution) gratuit vous donne votre objectif et le temps nécessaire pour l’atteindre.
+
 Sans elle, chaque imprévu se transforme en découvert ou en crédit. Avec elle, un imprévu reste simplement une dépense.
 
 ## Combien mettre de côté ?

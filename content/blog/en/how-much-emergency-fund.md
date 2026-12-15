@@ -9,6 +9,8 @@ coverAlt: A piggy bank wearing a small life ring on a calm table
 
 An emergency fund is money you keep aside for the unexpected: a job loss, a medical bill, a broken car, an urgent flight home. It's what stops a bad week from turning into debt.
 
+**Want your exact number?** Use our free [emergency fund calculator](/tools/emergency-fund-calculator) to see your target and when you’ll reach it.
+
 The usual advice is "three to six months of expenses". That's a good range, but the right number depends on your life. Here's how to work out yours.
 
 ## Step 1: Calculate your essential monthly costs

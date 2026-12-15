@@ -10,6 +10,8 @@ coverAlt: Ein Sparschwein mit Rettungsring als Symbol für finanzielle Sicherhei
 
 <div class="answer-box"><p><strong>Kurz gesagt:</strong> Dein Notgroschen sollte <strong>3 bis 6 Monatsausgaben</strong> abdecken, nicht Monatsgehälter. Bei 1.800 € Ausgaben im Monat sind das also <strong>5.400 bis 10.800 €</strong>. Am besten liegt er auf einem <strong>Tagesgeldkonto</strong>, getrennt vom Girokonto. Fang mit einem ersten Ziel von <strong>1.000 €</strong> an.</p></div>
 
+**Direkt ausrechnen:** Mit unserem kostenlosen [Notgroschen-Rechner](/de/tools/notgroschen-rechner) siehst du in Sekunden, wie hoch dein Notgroschen sein sollte und wann du ihn erreichst.
+
 Ein Notgroschen (auch Notfallreserve oder Notfallfonds) ist Geld, das du für echte Notfälle zur Seite legst: die kaputte Waschmaschine, eine hohe Werkstattrechnung, eine Zahnbehandlung oder eine Phase ohne Einkommen. Er ist das Fundament jeder soliden Finanzplanung – noch vor dem Investieren.
 
 Ohne Notgroschen wird aus jedem unerwarteten Ereignis schnell ein Dispo-Kredit mit hohen Zinsen. Mit Notgroschen ist es einfach eine Ausgabe.
