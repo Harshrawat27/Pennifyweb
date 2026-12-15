@@ -4,6 +4,8 @@ import { BLOG_LANG_META, BLOG_LANGS, getAllPosts, getPosts } from '@/lib/blog';
 import { TOOL_PATH } from '@/lib/tools/emergency-fund';
 import { BUDGET_TOOL_PATH } from '@/lib/tools/budget-planner';
 import { SAVINGS_TOOL_PATH } from '@/lib/tools/savings';
+import { SINKING_FUND_PATH } from '@/lib/tools/sinking-fund';
+import { TEDORI_PATH } from '@/lib/tools/tedori';
 
 export const dynamic = 'force-static';
 
@@ -53,6 +55,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'monthly' as const,
     priority: 0.8,
   }));
+
+  tools.push({ url: url(SINKING_FUND_PATH), lastModified: now, changeFrequency: 'monthly', priority: 0.8 });
+  tools.push({ url: url(TEDORI_PATH), lastModified: now, changeFrequency: 'monthly', priority: 0.8 });
 
   return [...staticPages, ...blogIndexes, ...posts, ...tools];
 }

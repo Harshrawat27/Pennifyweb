@@ -12,6 +12,8 @@ coverAlt: Several small labeled jars of coins for car, holidays and gifts
 
 A sinking fund is money you set aside a little at a time for a specific expense you know is coming: car repairs, holiday gifts, an annual insurance bill, a vacation. Instead of paying for it all at once when it arrives, you've already saved for it.
 
+**Want your numbers fast?** Our free [sinking fund calculator](/tools/sinking-fund-calculator) adds up all your funds and shows how much to save each month and per paycheck.
+
 Sinking funds are one of the simplest ways to stop "surprise" expenses from breaking your budget. Because here's the thing: most of those surprises aren't really surprises. You know your car will need tires eventually. You know Christmas is in December. You just don't know exactly when the bill will land.
 
 ## Sinking fund vs. emergency fund
